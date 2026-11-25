@@ -1,4 +1,9 @@
 :80 {
+    @immutable path */_app/immutable/*
+    header @immutable Cache-Control "public, max-age=31536000, immutable"
+    @mutable not path */_app/immutable/*
+    header @mutable Cache-Control "no-cache"
+
     handle /api/* {
         uri strip_prefix /api
         reverse_proxy backend:3000

@@ -10,7 +10,8 @@ const config = {
 	},
         kit: {
                 adapter: adapter({ fallback: 'index.html' }),
-                paths: { base: process.env.BASE_PATH || '' }
+                paths: { base: process.env.BASE_PATH || '' },
+                version: { pollInterval: 60000 }
         }
 };
 

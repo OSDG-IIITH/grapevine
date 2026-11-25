@@ -3,8 +3,8 @@
 	import { onMount } from 'svelte';
 	import { Toaster } from 'svelte-sonner';
 	import IconBrandGithub from '@tabler/icons-svelte/icons/brand-github';
-	import { page } from '$app/state';
-	import { goto, afterNavigate } from '$app/navigation';
+	import { page, updated } from '$app/state';
+	import { goto, afterNavigate, beforeNavigate } from '$app/navigation';
 	import { base } from '$app/paths';
 	import Header from '$lib/components/Header.svelte';
 	import BottomNav from '$lib/components/BottomNav.svelte';
@@ -18,6 +18,10 @@
 	const PUBLIC_ROUTES = ['/login', '/verify', '/changelog'];
 
 	let authChecked = $state(false);
+
+	beforeNavigate(({ willUnload, to }) => {
+		if (updated.current && !willUnload && to?.url) location.href = to.url.href;
+	});
 
 	const routeId = $derived(page.route.id);
 	const isPublicRoute = $derived(!!routeId && PUBLIC_ROUTES.includes(routeId));
