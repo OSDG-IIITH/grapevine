@@ -54,6 +54,18 @@ async fn main() {
     let courses: Vec<Course> = read("seed/courses.json");
     let offerings: Vec<Offering> = read("seed/offerings.json");
 
+    let mut tx = pool.begin().await.expect("failed to start seed transaction");
+
+    // Correct the old seed's code in place so Classical Text Reading keeps its reviews.
+    sqlx::query(
+        "UPDATE courses SET code = 'HS0.301'
+         WHERE code = 'HS9.302' AND name IN
+             ('Classical Text Reading', 'Classical Text Readings', 'Classical Text Readings - I')",
+    )
+    .execute(&mut *tx)
+    .await
+    .expect("[seed] could not move Classical Text Reading from HS9.302 to HS0.301");
+
     // labs
     println!("[seed] inserting {} labs...", labs.len());
     let mut lab_ids: HashMap<String, String> = HashMap::new();
@@ -66,7 +78,7 @@ async fn main() {
              RETURNING id, shortname",
             id, lab.name, lab.shortname, lab.description
         )
-        .fetch_one(&pool)
+        .fetch_one(&mut *tx)
         .await
         .unwrap_or_else(|e| panic!("[seed] failed inserting lab {}: {e}", lab.shortname));
         lab_ids.insert(row.shortname, row.id);
@@ -84,7 +96,7 @@ async fn main() {
              RETURNING id, slug",
             id, f.name, f.slug, f.bio
         )
-        .fetch_one(&pool)
+        .fetch_one(&mut *tx)
         .await
         .unwrap_or_else(|e| panic!("[seed] failed inserting faculty {}: {e}", f.slug));
         faculty_ids.insert(row.slug.clone(), row.id.clone());
@@ -97,7 +109,7 @@ async fn main() {
                 "INSERT INTO faculty_labs (faculty_id, lab_id) VALUES ($1, $2) ON CONFLICT DO NOTHING",
                 row.id, lab_id
             )
-            .execute(&pool)
+            .execute(&mut *tx)
             .await
             .unwrap_or_else(|e| panic!("[seed] failed inserting faculty_labs for {}: {e}", f.slug));
         }
@@ -112,10 +124,12 @@ async fn main() {
             "INSERT INTO courses (id, code, name, description, shortnames)
              VALUES ($1, $2, $3, $4, $5)
              ON CONFLICT (code) DO UPDATE SET name = EXCLUDED.name, description = EXCLUDED.description, shortnames = EXCLUDED.shortnames
+             WHERE courses.code <> 'HS0.301' OR courses.name IN
+                 ('Classical Text Reading', 'Classical Text Readings', 'Classical Text Readings - I')
              RETURNING id, code",
             id, c.code, c.name, c.description, &c.shortnames
         )
-        .fetch_one(&pool)
+        .fetch_one(&mut *tx)
         .await
         .unwrap_or_else(|e| panic!("[seed] failed inserting course {}: {e}", c.code));
         course_ids.insert(row.code, row.id);
@@ -135,7 +149,7 @@ async fn main() {
              RETURNING id",
             id, course_id, o.season as _, o.year
         )
-        .fetch_one(&pool)
+        .fetch_one(&mut *tx)
         .await
         .unwrap_or_else(|e| panic!("[seed] failed inserting offering {}/{}/{}: {e}", o.course, o.season, o.year));
         let offering_id = row.id;
@@ -147,11 +161,12 @@ async fn main() {
                 "INSERT INTO offering_faculty (offering_id, faculty_id) VALUES ($1, $2) ON CONFLICT DO NOTHING",
                 offering_id, faculty_id
             )
-            .execute(&pool)
+            .execute(&mut *tx)
             .await
             .unwrap_or_else(|e| panic!("[seed] failed inserting offering_faculty for {slug}: {e}"));
         }
     }
 
+    tx.commit().await.expect("failed to commit seed transaction");
     println!("[seed] done.");
 }
