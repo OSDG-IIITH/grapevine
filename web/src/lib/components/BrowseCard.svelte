@@ -57,7 +57,7 @@
 		<div class="mt-auto flex flex-col gap-[6px]">
 			<div class="flex items-center gap-2">
 				<div class="flex-1"><SegBar score={c.overall ?? 0} size="sm" /></div>
-				<span class="text-[12px] text-[var(--fg)]" style="font-family: var(--mono);">{(c.overall ?? 0).toFixed(1)}</span>
+				<span class="text-[12px] text-[var(--fg)]" style="font-family: var(--mono);">{(c.overall ?? 0).toFixed(1)} ({c.reviews_count})</span>
 			</div>
 			{#if showdim && (c[dimkey as keyof CourseLean] as number) > 0}
 				<div class="flex items-center justify-between text-[11px] text-[var(--fg-3)]" style="font-family: var(--mono);">
@@ -83,7 +83,7 @@
 		<div class="mt-auto flex flex-col gap-[6px]">
 			<div class="flex items-center gap-2">
 				<div class="flex-1"><SegBar score={f.overall ?? 0} size="sm" /></div>
-				<span class="text-[12px] text-[var(--fg)]" style="font-family: var(--mono);">{(f.overall ?? 0).toFixed(1)}</span>
+				<span class="text-[12px] text-[var(--fg)]" style="font-family: var(--mono);">{(f.overall ?? 0).toFixed(1)} ({f.reviews_count})</span>
 			</div>
 			{#if showdim && (f[dimkey as keyof FacultyLean] as number) > 0}
 				<div class="flex items-center justify-between text-[11px] text-[var(--fg-3)]" style="font-family: var(--mono);">
