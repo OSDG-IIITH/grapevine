@@ -6,6 +6,7 @@ pub mod reviews;
 pub mod admin;
 pub mod reports;
 pub mod qa;
+pub mod lists;
 
 use axum::{extract::{FromRequestParts, Request}, middleware::{self, Next}, response::Response, routing::{get, patch, post, put}, Router};
 use axum::http::{HeaderValue, HeaderName, Method};
@@ -64,6 +65,7 @@ pub fn app(state: AppState) -> Router {
         .merge(reviews::router())
         .merge(reports::router())
         .merge(qa::router())
+        .merge(lists::router())
         .merge(admin::router())
         .layer(middleware::from_fn(require_verified));
 

@@ -128,6 +128,12 @@
 			</div>
 		</div>
 		<div class="flex items-center gap-2 self-start">
+			<a
+				href="{base}/courses/lists"
+				class="inline-flex items-center whitespace-nowrap rounded-[7px] border border-[var(--border-strong)] bg-[var(--bg-2)] px-[14px] py-2 text-[13px] font-medium text-[var(--fg-2)] transition-colors duration-[120ms] hover:bg-[var(--bg-3)] hover:text-[var(--fg)]"
+			>
+				Lists
+			</a>
 			{#if $currentUser?.is_admin}
 				<button
 					type="button"
