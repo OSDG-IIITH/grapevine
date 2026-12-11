@@ -15,7 +15,6 @@
 	const DIM_FACULTY: Record<string, string> = { research: 'Research', availability: 'Availability', mentorship: 'Mentorship', support: 'Support', workload: 'Workload' };
 
 	const dimkey = $derived(sortkey.replace(/_(asc|desc)$/, ''));
-	const showreviews = $derived(sortkey === 'reviews_desc' || sortkey === 'reviews_asc');
 	const showdim = $derived(
 		kind === 'course' ? dimkey in DIM_COURSE :
 		kind === 'faculty' ? dimkey in DIM_FACULTY : false
@@ -49,9 +48,6 @@
 		{@const c = item as CourseLean}
 		<div class="flex items-center gap-[10px]">
 			<span class="text-[11px] tracking-[0.04em] text-[var(--fg-3)]" style="font-family: var(--mono);">{c.code}</span>
-			{#if showreviews}
-				<span class="text-[11px] tracking-[0.04em] text-[var(--fg-4)]" style="font-family: var(--mono);">{c.reviews_count} reviews</span>
-			{/if}
 		</div>
 		<div class="text-[15px] font-medium leading-[1.3] tracking-[-0.01em] text-[var(--fg)]">{c.name}</div>
 		<div class="mt-auto flex flex-col gap-[6px]">
@@ -74,9 +70,6 @@
 				<span class="text-[11px] tracking-[0.04em] text-[var(--fg-3)]" style="font-family: var(--mono);">{f.labs.map((l) => l.short).join(' · ')}</span>
 			{:else}
 				<span></span>
-			{/if}
-			{#if showreviews}
-				<span class="text-[11px] tracking-[0.04em] text-[var(--fg-4)]" style="font-family: var(--mono);">{f.reviews_count} reviews</span>
 			{/if}
 		</div>
 		<div class="text-[15px] font-medium leading-[1.3] tracking-[-0.01em] text-[var(--fg)]">{f.name}</div>
