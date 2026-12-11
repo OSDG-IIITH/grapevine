@@ -40,7 +40,11 @@ fn ratings(vals: &[f32], labels: &[&str]) -> String {
 }
 
 fn quote(s: &str) -> String {
-    s.trim().lines().map(|l| if l.trim().is_empty() { ">".to_string() } else { format!("> {}", l) }).collect::<Vec<_>>().join("\n")
+    let s: String = s.replace("\r\n", "\n").chars()
+        .map(|c| if matches!(c, '\r' | '\u{0B}' | '\u{0C}' | '\u{85}' | '\u{2028}' | '\u{2029}') { '\n' } else { c })
+        .filter(|c| *c == '\n' || *c == '\t' || !c.is_control())
+        .collect();
+    s.trim().split('\n').map(|l| if l.trim().is_empty() { ">".to_string() } else { format!("> {}", l) }).collect::<Vec<_>>().join("\n")
 }
 
 fn qa(out: &mut String, qs: &[(String, String)], answers: &HashMap<String, Vec<(Option<String>, String)>>, offerings: &HashMap<String, Offering>) {
