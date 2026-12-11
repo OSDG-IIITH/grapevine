@@ -1549,7 +1549,7 @@
     ]
   },
   {
-    "code": "HS9.302",
+    "code": "HS0.301",
     "name": "Classical Text Reading",
     "description": "",
     "shortnames": [
@@ -2140,6 +2140,210 @@
   {
     "code": "TBD",
     "name": "Structural Safety of Built Infrastructure",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "CL3.411",
+    "name": "NLP for Healthcare",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "CL3.412",
+    "name": "Mechanistic Interpretability of Language Models",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "CS2.401",
+    "name": "FPGA based Accelerator Design",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "CS3.406",
+    "name": "Programming AI Accelerators",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "CS5.501",
+    "name": "Scientific Visualisation",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "CS6.403",
+    "name": "Autonomous Software Engineering",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "CS7.510",
+    "name": "Diffusion Models for Generative AI",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "CS9.401",
+    "name": "CSE B.Tech Project II",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "CS9.442",
+    "name": "Topics in AI for Healthcare",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "EC2.414",
+    "name": "Advanced Memory Circuits and Systems",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "EC2.415",
+    "name": "Optoelectronics & Integrated Photonics",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "EC2.416",
+    "name": "Micro & Nano Fabrication Technology for ICs",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "EC5.415",
+    "name": "Information, Computation and Learning",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "EC9.401",
+    "name": "ECE B.Tech Project II",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "GS3.603",
+    "name": "Earth System Science and Modelling",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "HS0.203a",
+    "name": "Basics of Ethics (HS0.203a)",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "HS0.203b",
+    "name": "Basics of Ethics (HS0.203b)",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "HS3.402",
+    "name": "Understanding Public and Digital History",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "HS5.402",
+    "name": "Identity and Economic Development",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "MA4.406",
+    "name": "Complex Analysis",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "MA6.501",
+    "name": "Advanced Probability Theory",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "OC1.101",
+    "name": "Sports-1",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "OC1.103",
+    "name": "Sports-3",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "OC3.101",
+    "name": "Value Education-1",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "PD1.402",
+    "name": "Service Design",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "PD2.402",
+    "name": "Early Stage Funding for a Startup",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "PD2.404",
+    "name": "Market Research and Validation",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "PD2.405",
+    "name": "System Thinking and Design",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "PD3.401",
+    "name": "AI for Product Managers",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "PD9.401",
+    "name": "PDM Project-1",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "SC3.302",
+    "name": "Bioinformatics-II",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "SC4.415",
+    "name": "Computer Aided Drug Design",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "SC4.430",
+    "name": "Quantum Information Science",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "SC9.600",
+    "name": "CCNSB Seminar",
     "description": "",
     "shortnames": []
   }

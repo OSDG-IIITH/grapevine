@@ -1936,7 +1936,7 @@
     ]
   },
   {
-    "course": "HS9.302",
+    "course": "HS0.301",
     "season": "M",
     "year": 25,
     "faculty": [
@@ -3454,5 +3454,1197 @@
     "season": "S",
     "year": 26,
     "faculty": []
+  },
+  {
+    "course": "CE0.501",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "pravin-kumar-venkat-rao"
+    ]
+  },
+  {
+    "course": "CE1.501",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "sunitha-palissery"
+    ]
+  },
+  {
+    "course": "CE1.502",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "shubham-singhal"
+    ]
+  },
+  {
+    "course": "CE1.607",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "pravin-kumar-venkat-rao"
+    ]
+  },
+  {
+    "course": "CE1.610",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "sunitha-palissery"
+    ]
+  },
+  {
+    "course": "CE1.621",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "shubham-singhal"
+    ]
+  },
+  {
+    "course": "CE4.501",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "jofin-george"
+    ]
+  },
+  {
+    "course": "CE9.609",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "shruthi-k",
+      "sachin-chaudhari"
+    ]
+  },
+  {
+    "course": "CG1.402",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "bhaktee-dongaonkar",
+      "bapi-raju"
+    ]
+  },
+  {
+    "course": "CG1.403",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "bhaktee-dongaonkar"
+    ]
+  },
+  {
+    "course": "CG3.401",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "bapi-raju"
+    ]
+  },
+  {
+    "course": "CG3.402",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "vinoo-alluri"
+    ]
+  },
+  {
+    "course": "CG4.402",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "kavita-vemuri"
+    ]
+  },
+  {
+    "course": "CG9.600",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "priyanka-srivastava",
+      "bapi-raju"
+    ]
+  },
+  {
+    "course": "CL1.101",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "chiranjeevi-yarra",
+      "radhika-mamidi"
+    ]
+  },
+  {
+    "course": "CL2.203",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "aditi-mukherjee"
+    ]
+  },
+  {
+    "course": "CL2.405",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "chiranjeevi-yarra"
+    ]
+  },
+  {
+    "course": "CL3.202",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "rajakrishnan-p-rajkumar"
+    ]
+  },
+  {
+    "course": "CL3.411",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "parameswari-krishnamurthy",
+      "dipti-m-sharma"
+    ]
+  },
+  {
+    "course": "CL3.412",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "hrishikesh-terdalkar"
+    ]
+  },
+  {
+    "course": "CL9.605",
+    "season": "M",
+    "year": 26,
+    "faculty": []
+  },
+  {
+    "course": "CS0.101",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "abhishek-deshpande",
+      "vineet-gandhi",
+      "charu-sharma"
+    ]
+  },
+  {
+    "course": "CS0.301",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "shatrunjay-rawat"
+    ]
+  },
+  {
+    "course": "CS1.301",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "girish-varma"
+    ]
+  },
+  {
+    "course": "CS1.302",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "shantanav-chakraborty"
+    ]
+  },
+  {
+    "course": "CS1.304",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "lini-thomas",
+      "kshitij-gajjar"
+    ]
+  },
+  {
+    "course": "CS1.402",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "venkatesh-choppella"
+    ]
+  },
+  {
+    "course": "CS1.405",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "suryajith-chillara"
+    ]
+  },
+  {
+    "course": "CS1.408",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "sujit-gujar"
+    ]
+  },
+  {
+    "course": "CS2.401",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "suresh-purini"
+    ]
+  },
+  {
+    "course": "CS2.501",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "suresh-purini",
+      "priyesh-shukla"
+    ]
+  },
+  {
+    "course": "CS3.301",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "deepak-gangadharan"
+    ]
+  },
+  {
+    "course": "CS3.304",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "krishna-reddy-polepalli"
+    ]
+  },
+  {
+    "course": "CS3.306",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "vikram-pudi"
+    ]
+  },
+  {
+    "course": "CS3.401",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "kishore-kothapalli"
+    ]
+  },
+  {
+    "course": "CS3.402",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "ashok-kumar-das"
+    ]
+  },
+  {
+    "course": "CS3.406",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "girish-varma",
+      "pj-narayanan"
+    ]
+  },
+  {
+    "course": "CS4.301",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "kamalakar-karlapalem"
+    ]
+  },
+  {
+    "course": "CS4.405",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "krishna-reddy-polepalli"
+    ]
+  },
+  {
+    "course": "CS4.406",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "anil-nelakanti"
+    ]
+  },
+  {
+    "course": "CS5.501",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "raghavendra-gs"
+    ]
+  },
+  {
+    "course": "CS6.302",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "abhishek-kumar-singh"
+    ]
+  },
+  {
+    "course": "CS6.403",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "karthik-vaidhyanathan"
+    ]
+  },
+  {
+    "course": "CS6.501",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "raghu-reddy"
+    ]
+  },
+  {
+    "course": "CS7.403",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "saikiran-bulusu",
+      "anoop-namboodiri"
+    ]
+  },
+  {
+    "course": "CS7.404",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "raghavendra-gs"
+    ]
+  },
+  {
+    "course": "CS7.501",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "manish-shrivastava"
+    ]
+  },
+  {
+    "course": "CS7.503",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "madhava-krishna"
+    ]
+  },
+  {
+    "course": "CS7.510",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "naresh-manwani",
+      "saikiran-bulusu"
+    ]
+  },
+  {
+    "course": "CS8.501",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "srinathan-kannan",
+      "ashok-kumar-das"
+    ]
+  },
+  {
+    "course": "CS9.401",
+    "season": "M",
+    "year": 26,
+    "faculty": []
+  },
+  {
+    "course": "CS9.425",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "nimmi-rangaswamy"
+    ]
+  },
+  {
+    "course": "CS9.428",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "rc-prasad"
+    ]
+  },
+  {
+    "course": "CS9.429",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "ramesh-loganathan",
+      "arjun-rajashekar"
+    ]
+  },
+  {
+    "course": "CS9.442",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "vinod-pk",
+      "bapi-raju",
+      "raja-poladi"
+    ]
+  },
+  {
+    "course": "CS9.605",
+    "season": "M",
+    "year": 26,
+    "faculty": []
+  },
+  {
+    "course": "EC2.101",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "anshu-sarje",
+      "priyesh-shukla",
+      "anil-kumar-vuppala",
+      "madhava-krishna",
+      "sourav-garg"
+    ]
+  },
+  {
+    "course": "EC2.102",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "praful-mankar",
+      "saikiran-bulusu"
+    ]
+  },
+  {
+    "course": "EC2.201",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "abhishek-srivastava"
+    ]
+  },
+  {
+    "course": "EC2.408",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "zia-abbas"
+    ]
+  },
+  {
+    "course": "EC2.409",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "aftab-hussain"
+    ]
+  },
+  {
+    "course": "EC2.410",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "zia-abbas",
+      "abhishek-pullela"
+    ]
+  },
+  {
+    "course": "EC2.414",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "priyesh-shukla"
+    ]
+  },
+  {
+    "course": "EC2.415",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "tanmay-bhowmik"
+    ]
+  },
+  {
+    "course": "EC2.416",
+    "season": "M",
+    "year": 26,
+    "faculty": []
+  },
+  {
+    "course": "EC3.202",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "deepak-gangadharan",
+      "sachin-chaudhari",
+      "aftab-hussain"
+    ]
+  },
+  {
+    "course": "EC4.401",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "antony-thomas"
+    ]
+  },
+  {
+    "course": "EC4.402",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "harikumar-kandath"
+    ]
+  },
+  {
+    "course": "EC5.101",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "prasad-krishnan",
+      "aftab-hussain"
+    ]
+  },
+  {
+    "course": "EC5.201",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "santosh-nannuru"
+    ]
+  },
+  {
+    "course": "EC5.202",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "spandan-roy"
+    ]
+  },
+  {
+    "course": "EC5.406",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "praful-mankar",
+      "arti-yardi"
+    ]
+  },
+  {
+    "course": "EC5.407",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "rajeev-gangula"
+    ]
+  },
+  {
+    "course": "EC5.412",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "santosh-nannuru",
+      "gowtham-kurri"
+    ]
+  },
+  {
+    "course": "EC5.415",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "prasad-krishnan"
+    ]
+  },
+  {
+    "course": "EC9.401",
+    "season": "M",
+    "year": 26,
+    "faculty": []
+  },
+  {
+    "course": "EC9.605",
+    "season": "M",
+    "year": 26,
+    "faculty": []
+  },
+  {
+    "course": "GS0.101",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "rehana-shaik",
+      "ks-rajan"
+    ]
+  },
+  {
+    "course": "GS1.402",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "kuldeep-kurte",
+      "ks-rajan"
+    ]
+  },
+  {
+    "course": "GS1.501",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "rc-prasad",
+      "kiran-chand-thumaty"
+    ]
+  },
+  {
+    "course": "GS2.401",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "rc-prasad",
+      "kuldeep-kurte"
+    ]
+  },
+  {
+    "course": "GS3.603",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "kiran-chand-thumaty"
+    ]
+  },
+  {
+    "course": "HS0.202",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "rajorshi-ray",
+      "isha-dubey"
+    ]
+  },
+  {
+    "course": "HS0.203a",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "ashwin-jayanti",
+      "saurabh-todariya"
+    ]
+  },
+  {
+    "course": "HS0.203b",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "ashwin-jayanti",
+      "saurabh-todariya"
+    ]
+  },
+  {
+    "course": "HS0.216",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "anirban-dasgupta",
+      "khaliq-parkar"
+    ]
+  },
+  {
+    "course": "HS0.301",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "ashwin-jayanti"
+    ]
+  },
+  {
+    "course": "HS1.210",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "saroja-tk"
+    ]
+  },
+  {
+    "course": "HS1.401",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "harjinder-singh"
+    ]
+  },
+  {
+    "course": "HS2.201",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "rajorshi-ray"
+    ]
+  },
+  {
+    "course": "HS2.202",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "priyanka-srivastava"
+    ]
+  },
+  {
+    "course": "HS3.201",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "aniket-alam"
+    ]
+  },
+  {
+    "course": "HS3.402",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "isha-dubey"
+    ]
+  },
+  {
+    "course": "HS4.102",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "aniket-alam",
+      "aakansha-natani"
+    ]
+  },
+  {
+    "course": "HS5.202",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "anirban-dasgupta"
+    ]
+  },
+  {
+    "course": "HS5.402",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "angarika-rakshit"
+    ]
+  },
+  {
+    "course": "HS7.101",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "radhika-krishnan"
+    ]
+  },
+  {
+    "course": "HS8.201",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "sushmita-banerji"
+    ]
+  },
+  {
+    "course": "HS9.605",
+    "season": "M",
+    "year": 26,
+    "faculty": []
+  },
+  {
+    "course": "MA4.101",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "indranil-chakrabarty",
+      "uttam-singh",
+      "lalitha-vadlamani"
+    ]
+  },
+  {
+    "course": "MA4.406",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "lakshmi-burra"
+    ]
+  },
+  {
+    "course": "MA5.101",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "praveen-paruchuri",
+      "suryajith-chillara"
+    ]
+  },
+  {
+    "course": "MA6.101",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "tejas-bodas"
+    ]
+  },
+  {
+    "course": "MA6.102",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "praful-mankar"
+    ]
+  },
+  {
+    "course": "MA6.301",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "naresh-manwani"
+    ]
+  },
+  {
+    "course": "MA6.302",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "pawan-kumar"
+    ]
+  },
+  {
+    "course": "MA6.501",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "khushboo-agarwal"
+    ]
+  },
+  {
+    "course": "New_Environmental_Humanities",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "subha-chakraburtty"
+    ]
+  },
+  {
+    "course": "New_LM_Agents",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "vasudeva-varma"
+    ]
+  },
+  {
+    "course": "New_QECC",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "lalitha-vadlamani"
+    ]
+  },
+  {
+    "course": "OC1.101",
+    "season": "M",
+    "year": 26,
+    "faculty": []
+  },
+  {
+    "course": "OC1.103",
+    "season": "M",
+    "year": 26,
+    "faculty": []
+  },
+  {
+    "course": "OC2.101",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "saroja-tk"
+    ]
+  },
+  {
+    "course": "OC3.101",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "indranil-chakrabarty",
+      "saurabh-todariya"
+    ]
+  },
+  {
+    "course": "OC9.600",
+    "season": "M",
+    "year": 26,
+    "faculty": []
+  },
+  {
+    "course": "PD1.301",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "raman-saxena"
+    ]
+  },
+  {
+    "course": "PD1.402",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "raman-saxena"
+    ]
+  },
+  {
+    "course": "PD2.401",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "ramesh-swaminathan"
+    ]
+  },
+  {
+    "course": "PD2.402",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "sridhar-kalyanasundaram"
+    ]
+  },
+  {
+    "course": "PD2.404",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "ratan-k-putla"
+    ]
+  },
+  {
+    "course": "PD2.405",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "raman-saxena"
+    ]
+  },
+  {
+    "course": "PD2.421",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "himanshu"
+    ]
+  },
+  {
+    "course": "PD2.501",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "ravi-warrier"
+    ]
+  },
+  {
+    "course": "PD3.401",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "aditya-t"
+    ]
+  },
+  {
+    "course": "PD9.401",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "raman-saxena",
+      "prakash-yalla",
+      "raghu-reddy"
+    ]
+  },
+  {
+    "course": "SC1.110",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "prabhakar-bhimalapuram",
+      "samyadeb-bhattacharya"
+    ]
+  },
+  {
+    "course": "SC1.203",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "harjinder-singh"
+    ]
+  },
+  {
+    "course": "SC1.310",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "samyadeb-bhattacharya"
+    ]
+  },
+  {
+    "course": "SC1.415",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "diganta-das"
+    ]
+  },
+  {
+    "course": "SC1.421",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "subhadip-mitra",
+      "monalisa-patra"
+    ]
+  },
+  {
+    "course": "SC1.440",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "chittaranjan-hens"
+    ]
+  },
+  {
+    "course": "SC2.304",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "harjinder-singh"
+    ]
+  },
+  {
+    "course": "SC2.305",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "tapan-kumar-sau"
+    ]
+  },
+  {
+    "course": "SC2.309",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "prabhakar-bhimalapuram",
+      "tapan-kumar-sau"
+    ]
+  },
+  {
+    "course": "SC2.401",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "tapan-kumar-sau"
+    ]
+  },
+  {
+    "course": "SC3.101",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "vinod-pk"
+    ]
+  },
+  {
+    "course": "SC3.202",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "nita-parekh"
+    ]
+  },
+  {
+    "course": "SC3.302",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "nita-parekh"
+    ]
+  },
+  {
+    "course": "SC3.321",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "b-gopalakrishnan"
+    ]
+  },
+  {
+    "course": "SC4.101",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "marimuthu-krishnan"
+    ]
+  },
+  {
+    "course": "SC4.110",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "chittaranjan-hens",
+      "tapan-kumar-sau"
+    ]
+  },
+  {
+    "course": "SC4.415",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "deva-priyakumar"
+    ]
+  },
+  {
+    "course": "SC4.430",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "siddhartha-das"
+    ]
+  },
+  {
+    "course": "SC9.600",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "abhishek-deshpande"
+    ]
+  },
+  {
+    "course": "SC9.605",
+    "season": "M",
+    "year": 26,
+    "faculty": []
+  },
+  {
+    "course": "TBD",
+    "season": "M",
+    "year": 26,
+    "faculty": [
+      "jofin-george"
+    ]
   }
 ]
