@@ -13,6 +13,7 @@
 		{ id: 'courses', label: 'Courses', href: '/courses' },
 		{ id: 'faculty', label: 'Faculty', href: '/faculty' },
 		{ id: 'labs', label: 'Labs', href: '/labs' },
+		{ id: 'timetable', label: 'Timetable', href: '/timetable' },
 		{ id: 'review', label: 'Review', href: '/review' }
 	];
 
@@ -95,7 +96,7 @@
 			aria-hidden={ishome}
 			disabled={ishome}
 			onclick={() => searchOpen.set(true)}
-			class="hidden w-[320px] items-center gap-[10px] whitespace-nowrap rounded-lg border border-[var(--border)] bg-[var(--bg-inset)] px-3 py-[7px] text-[13px] text-[var(--fg-3)] transition-[border-color,color] duration-[120ms] hover:border-[var(--border-2)] hover:text-[var(--fg-2)] md:flex {ishome ? 'invisible pointer-events-none' : ''}"
+			class="hidden w-[320px] items-center gap-[10px] whitespace-nowrap rounded-lg border border-[var(--border)] bg-[var(--bg-inset)] px-3 py-[7px] text-[13px] text-[var(--fg-3)] transition-[border-color,color] duration-[120ms] hover:border-[var(--border-2)] hover:text-[var(--fg-2)] xl:flex {ishome ? 'invisible pointer-events-none' : ''}"
 		>
 			<IconSearch size={14} stroke={2} class="shrink-0" aria-hidden />
 			<span class="overflow-hidden text-ellipsis whitespace-nowrap">Search courses, labs, faculty…</span>
@@ -112,7 +113,7 @@
 				type="button"
 				aria-label="Search"
 				onclick={() => searchOpen.set(true)}
-				class="flex h-[30px] w-[30px] items-center justify-center rounded-lg border border-[var(--border)] text-[var(--fg-3)] transition-colors duration-[120ms] hover:border-[var(--border-2)] hover:text-[var(--fg)] md:hidden"
+				class="flex h-[30px] w-[30px] items-center justify-center rounded-lg border border-[var(--border)] text-[var(--fg-3)] transition-colors duration-[120ms] hover:border-[var(--border-2)] hover:text-[var(--fg)] xl:hidden"
 			>
 				<IconSearch size={15} stroke={1.8} aria-hidden />
 			</button>

@@ -58,6 +58,7 @@ pub fn app(state: AppState) -> Router {
         .route("/me/drafts/:id", put(handlers::drafts::update).delete(handlers::drafts::delete))
         .route("/search", get(handlers::search::search))
         .route("/export", get(handlers::export::export))
+        .route("/plan", get(handlers::plan::get).put(handlers::plan::save))
         .merge(courses::router())
         .merge(offerings::router())
         .merge(faculty::router())

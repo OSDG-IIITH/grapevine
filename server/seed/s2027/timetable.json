@@ -1,0 +1,1543 @@
+{
+  "term": "S2027",
+  "version": 1,
+  "courses": [
+    {
+      "code": "CS2.201",
+      "name": "Computer Systems Organization",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC5.205",
+      "name": "Introduction to Coding Theory",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "A1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC5.207",
+      "name": "The Mathematics of Information: Theory & Application",
+      "section": null,
+      "half": "H2",
+      "slots": [
+        "A1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS1.404",
+      "name": "Optimization Methods",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS5.401",
+      "name": "User Interaction and Usability of Digital Products",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CL5.401",
+      "name": "Topics in SSMT",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CE1.603",
+      "name": "Advanced Structural Analysis",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC2.412",
+      "name": "CMOS Oscillator Design",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS3.303",
+      "name": "Introduction to IoT",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A2"
+      ],
+      "labs": [
+        {
+          "day": "thu",
+          "start": "14:00",
+          "end": "17:00"
+        }
+      ]
+    },
+    {
+      "code": "EC2.103",
+      "name": "Analog Electronic Circuits",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A2"
+      ],
+      "labs": [
+        {
+          "day": "wed",
+          "start": "14:00",
+          "end": "17:00"
+        }
+      ]
+    },
+    {
+      "code": "SC2.101",
+      "name": "General and Structural Chemistry",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CL1.102",
+      "name": "Introduction to Linguistics II",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS8.101",
+      "name": "Making of Contemporary World",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS6.301",
+      "name": "Design and Analysis of Software Systems",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC4.411",
+      "name": "Machine learning for Natural Sciences",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC3.410",
+      "name": "NGS Data Analysis",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC2.301",
+      "name": "Physics of Soft Condensed Matter",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A2"
+      ],
+      "labs": []
+    },
+    {
+      "code": null,
+      "name": "Condensed Matter Physics with Ultracold atoms",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC1.308",
+      "name": "The Universe Across Scales",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CE1.601",
+      "name": "Earthquake Engineering",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC5.102",
+      "name": "Information and Communication",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC4.102",
+      "name": "Computing in Sciences II",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "A3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "GS0.301",
+      "name": "Introduction to Spatial Sciences & Technology",
+      "section": null,
+      "half": "H2",
+      "slots": [
+        "A3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS8.102a",
+      "name": "Intro to Human Sciences",
+      "section": "A",
+      "audience": "UG2 ECE/D, CLD, CGD & UG3 CND",
+      "half": "full",
+      "slots": [
+        "A3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC2.202",
+      "name": "Organic Chemistry",
+      "section": null,
+      "half": "H2",
+      "slots": [
+        "A3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS6.303",
+      "name": "Foundations for Trustworthy Parallel Computing",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "A3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS8.401",
+      "name": "Principles of Information Security",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS6.504",
+      "name": "Law, Technology and Digital Governance",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS7.405",
+      "name": "Responsible and Safe AI",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CG3.403",
+      "name": "Behavioral research statistical methods",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CG2.401",
+      "name": "Cognitive Neuroscience",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC4.403",
+      "name": "Robotics Planning and Navigation",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS9.424",
+      "name": "Technology Product Entrepreneurship",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A3"
+      ],
+      "labs": []
+    },
+    {
+      "code": null,
+      "name": "Cognitive Science Seminar",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS2.502",
+      "name": "Hardware for AI",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "GS3.404",
+      "name": "Ecoinformatics",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A3"
+      ],
+      "labs": []
+    },
+    {
+      "code": null,
+      "name": "Personal Financial Planning",
+      "section": null,
+      "half": "H2",
+      "slots": [
+        "A3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS8.102b",
+      "name": "Intro to Human Sciences",
+      "section": "B",
+      "audience": "UG2 CSE/D",
+      "half": "full",
+      "slots": [
+        "A4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC2.204",
+      "name": "Intro to Processor Architecture",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "A4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC1.204",
+      "name": "Thermodynamics",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "A4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC3.203",
+      "name": "Systems Biology",
+      "section": null,
+      "half": "H2",
+      "slots": [
+        "A4"
+      ],
+      "labs": []
+    },
+    {
+      "code": null,
+      "name": "Cyber Law and cybersecurity",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS1.211",
+      "name": "Literary Translation: Theory and Practice",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "A4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS8.301",
+      "name": "Introduction to Information Security",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "A4",
+        "thu5"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS7.603",
+      "name": "Topics in Reinforcement Learning",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "MA7.501",
+      "name": "Continuous Variable Quantum Information Theory and Computation",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A4"
+      ],
+      "labs": []
+    },
+    {
+      "code": null,
+      "name": "Geospatial for Sustainable Development",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS7.303",
+      "name": "Digital Signal Analysis",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "A5"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS7.403",
+      "name": "Statistical Methods in AI",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A5"
+      ],
+      "labs": []
+    },
+    {
+      "code": "PD2.406",
+      "name": "Speculative Design",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A5"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC5.408",
+      "name": "Speech Signal Processing",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A5"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC2.502",
+      "name": "Flexible Electronics",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A5"
+      ],
+      "labs": []
+    },
+    {
+      "code": "MA8.402",
+      "name": "Mathematics for Finance",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A5"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CG5.405",
+      "name": "Art, Vision, & Feelings",
+      "section": null,
+      "half": "H2",
+      "slots": [
+        "A5"
+      ],
+      "labs": []
+    },
+    {
+      "code": "PD1.411",
+      "name": "Product Design Workshop",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A5"
+      ],
+      "labs": []
+    },
+    {
+      "code": "PD2.403",
+      "name": "Sustainable Growth Strategy for Startup",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "A6"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS0.210",
+      "name": "Literature and the Ethics of Telling a Story",
+      "section": null,
+      "half": "H2",
+      "slots": [
+        "fri5",
+        "A6"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS0.306",
+      "name": "Debates in Indian Philosophy",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "sat2",
+        "A6"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS3.304",
+      "name": "Gutenberg Parenthesis",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "fri5",
+        "A6"
+      ],
+      "labs": []
+    },
+    {
+      "code": null,
+      "name": "Science and Literature",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A6"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS1.201",
+      "name": "Data Structures and Algorithms",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC5.206",
+      "name": "Introduction to Statistical Signal Processing",
+      "section": null,
+      "half": "H2",
+      "slots": [
+        "B1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC2.207",
+      "name": "Intro to VLSI and Embedded Systems",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "B1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS1.305",
+      "name": "Introduction to Algorithms Engineering",
+      "section": null,
+      "half": "H2",
+      "slots": [
+        "B1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS9.312",
+      "name": "Introduction to Quantum Information and Computation",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "B1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "PD2.502",
+      "name": "Product Lifecycle Management",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC2.316",
+      "name": "Molecular Modeling and Simulations",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC3.316",
+      "name": "Mathematical Models in Biology",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC1.420",
+      "name": "Introduction to Particle Physics",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC3.404",
+      "name": "Molecular Biology",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC2.315",
+      "name": "Molecular Symmetry and Quantum Mechanics",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC1.102",
+      "name": "Classical Mechanics",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC1.101",
+      "name": "Electrodynamics",
+      "section": null,
+      "half": "H2",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CL3.101",
+      "name": "Computational Linguistics 1",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC1.205",
+      "name": "Statistical Mechanics",
+      "section": null,
+      "half": "H2",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC2.203",
+      "name": "Biomolecular Structures",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS7.301",
+      "name": "Science, Technology and Society",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS0.302",
+      "name": "Computing Tools",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS9.311",
+      "name": "Introduction to Brain and Cognition",
+      "section": null,
+      "half": "H2",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS3.307",
+      "name": "Performance Modeling of Computer Systems",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": null,
+      "name": "Engineering Virtual Reality Systems",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC2.401",
+      "name": "Analog IC Design",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CE1.608",
+      "name": "Analysis & Design of Precast and Prestressed Structures",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CL3.408",
+      "name": "Applications of Language Models",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC2.411",
+      "name": "Advanced Devices",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS3.404",
+      "name": "Internals of Application Servers",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC5.414",
+      "name": "Machine learning for communication",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS7.505",
+      "name": "Computer Vision",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "GS1.502",
+      "name": "Digital Photogrammetry and UAV Data Processing",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS6.401",
+      "name": "Software Engineering",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "MA2.101",
+      "name": "Linear Algebra",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS0.201",
+      "name": "Thinking and Knowing in the Human Sciences-I",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CL2.204",
+      "name": "Language Typology and Universals",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS0.302",
+      "name": "Research Methods in Human Sciences",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS1.306",
+      "name": "Numerical Algorithms",
+      "section": null,
+      "half": "H2",
+      "slots": [
+        "B3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC5.203",
+      "name": "Communication Theory",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS8.403",
+      "name": "System and Network Security",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CE8.401",
+      "name": "Disaster Management",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS9.433",
+      "name": "Hydro Informatics & Climate Sciences",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CE1.609",
+      "name": "Analysis and Design of Bridge Infrastructure",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CL3.414",
+      "name": "Topics in Architecture for NLP",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "MA4.301",
+      "name": "Differential Equations",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC4.202",
+      "name": "Intro to Robotics: Perception and Planning",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "B4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC2.206",
+      "name": "Foundations of RF and Microwave Sensors",
+      "section": null,
+      "half": "H2",
+      "slots": [
+        "B4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS1.406",
+      "name": "Advanced Algorithms",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC4.501",
+      "name": "Advances in Robotics and Control",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS1.502",
+      "name": "Information-Theoretic Methods in Computer Science",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CL3.413",
+      "name": "Multimodal NLP",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CG4.401",
+      "name": "Music, Mind, and technology",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B4"
+      ],
+      "labs": []
+    },
+    {
+      "code": null,
+      "name": "Theory of Innovation",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS9.441",
+      "name": "Applied Attention Theory",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CG3.501",
+      "name": "Cognitive Science & AI",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS4.401",
+      "name": "Data Systems",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "GS1.401",
+      "name": "Optical Remote Sensing",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS7.506",
+      "name": "Causal Inference",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CL3.409",
+      "name": "Evaluation Methods for NLP",
+      "section": null,
+      "half": "H2",
+      "slots": [
+        "B4"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS4.302",
+      "name": "Data Visualisation",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "B5"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS1.302",
+      "name": "Readings in Russian Literature",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B5"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS4.303",
+      "name": "Digital Democracy and Data Governance in the EU",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B5"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS0.223",
+      "name": "Thinking through design and use of artefacts",
+      "section": null,
+      "half": "H2",
+      "slots": [
+        "B5"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS3.305",
+      "name": "Migrants and Migration in Modern South Asia",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B5"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS9.425",
+      "name": "Social Science Perspectives on HCI",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B5"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS8.304",
+      "name": "Digital City",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B5"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS1.209",
+      "name": "Music, Language, Creativity",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B5"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC4.404",
+      "name": "Mechatronics System Design",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B6"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC5.411",
+      "name": "Modern Coding Theory",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B6"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS1.403",
+      "name": "Compilers",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B6"
+      ],
+      "labs": []
+    },
+    {
+      "code": "GS2.503",
+      "name": "Spatial Data Sciences",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B6"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS6.201",
+      "name": "Introduction to Software Systems",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "C1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS7.401",
+      "name": "Introduction to NLP",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "C1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS8.402",
+      "name": "Information Security Audit and Assurance",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "C1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS7.302",
+      "name": "Computer Graphics",
+      "section": null,
+      "half": "H2",
+      "slots": [
+        "C1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS3.401",
+      "name": "Distributed Systems",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "C1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CL3.406",
+      "name": "Linguistic Data 3: Data Modeling in ILs",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "C1"
+      ],
+      "labs": []
+    },
+    {
+      "code": "OC2.102",
+      "name": "Arts-2",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "C2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS7.301",
+      "name": "Machine, Data and Learning",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "C2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS0.208",
+      "name": "Questions of Crime and Punishment in Literature",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "C2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS0.224",
+      "name": "Algorithmic Ethics",
+      "section": null,
+      "half": "H2",
+      "slots": [
+        "C2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "CS7.504",
+      "name": "Fairness, Privacy and Ethics",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "C2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS0.222",
+      "name": "Sustainable AI: Hardware, Software and Policy Landscape",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "C2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS0.225",
+      "name": "Ethics in Applied Linguistics Research",
+      "section": null,
+      "half": "H1",
+      "slots": [
+        "C2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "HS4.301",
+      "name": "Environment and Politics in India",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "wed2",
+        "fri5"
+      ],
+      "labs": []
+    },
+    {
+      "code": null,
+      "name": "Ethics of Witnessing",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "C2"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC1.111a",
+      "name": "Science II",
+      "section": "A",
+      "audience": "UG2-CSE, CSD",
+      "half": "full",
+      "slots": [
+        "C3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "SC1.111a",
+      "name": "Science II",
+      "section": "B",
+      "audience": "UG3-ECE, ECD, CLD, CHD, CGD",
+      "half": "full",
+      "slots": [
+        "C3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "EC2.202",
+      "name": "Electronics Workshop II",
+      "section": null,
+      "half": "full",
+      "slots": [],
+      "labs": [
+        {
+          "day": "tue",
+          "start": "10:00",
+          "end": "13:00"
+        },
+        {
+          "day": "fri",
+          "start": "10:00",
+          "end": "13:00"
+        }
+      ]
+    },
+    {
+      "code": "SC4.111",
+      "name": "Science Lab II",
+      "section": null,
+      "half": "full",
+      "slots": [],
+      "labs": [
+        {
+          "day": "tue",
+          "start": "14:00",
+          "end": "17:00"
+        },
+        {
+          "day": "fri",
+          "start": "14:00",
+          "end": "17:00"
+        }
+      ]
+    },
+    {
+      "code": null,
+      "name": "Micro and Nano Fabrication Technology Lab",
+      "section": null,
+      "half": "full",
+      "slots": [],
+      "labs": [
+        {
+          "day": "wed",
+          "start": "08:30",
+          "end": "18:30"
+        }
+      ]
+    },
+    {
+      "code": "PD2.422",
+      "name": "Business Finance",
+      "section": null,
+      "half": "full",
+      "slots": [],
+      "labs": [
+        {
+          "day": "sat",
+          "start": "14:00",
+          "end": "17:00"
+        }
+      ]
+    }
+  ]
+}

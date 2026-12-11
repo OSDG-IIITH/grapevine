@@ -14,7 +14,8 @@ import type {
 	ExternalCourseReview, ExternalAdvisorReview,
 	AdminExternalCourseReview, AdminExternalAdvisorReview,
 	Question, QaTarget, QaSort,
-	ListLean, ListDetail
+	ListLean, ListDetail,
+	Plan, Pick
 } from './types';
 
 const BASE = PUBLIC_API_URL || '/grapevine/api';
@@ -107,6 +108,14 @@ export async function getLists(): Promise<ListLean[] | null> {
 export async function getList(slug: string, season?: string, year?: number): Promise<ListDetail | null> {
 	const qs = season && year ? `?season=${season}&year=${year}` : '';
 	return apifetch<ListDetail>(`/lists/${encodeURIComponent(slug)}${qs}`);
+}
+
+export async function getPlan(): Promise<Plan | null> {
+	return apifetch<Plan>('/plan', undefined, true);
+}
+
+export async function savePicks(season: string, year: number, picks: Pick[]): Promise<boolean> {
+	return apivoid('/plan', json({ season, year, picks }, 'PUT'));
 }
 
 export async function getCourse(code: string): Promise<CourseDetail | null> {

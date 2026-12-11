@@ -1,4 +1,5 @@
 import snarkdown from 'snarkdown';
+import { marked } from 'marked';
 import DOMPurify from 'dompurify';
 
 const BLOCK = /^<(h[1-6]|ul|ol|blockquote|pre|hr)/;
@@ -14,6 +15,14 @@ export function rendermarkdown(text: string): string {
 	}
 	return DOMPurify.sanitize(html, {
 		ALLOWED_TAGS: ['p', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'strong', 'em', 'a', 'code', 'pre', 'ul', 'ol', 'li', 'br', 'blockquote'],
+		ALLOWED_ATTR: ['href'],
+	});
+}
+
+/** renders a full markdown document, nested lists included */
+export function renderdoc(text: string): string {
+	return DOMPurify.sanitize(marked.parse(text, { async: false }), {
+		ALLOWED_TAGS: ['p', 'h2', 'h3', 'h4', 'strong', 'em', 'a', 'code', 'ul', 'ol', 'li', 'br', 'blockquote'],
 		ALLOWED_ATTR: ['href'],
 	});
 }

@@ -70,6 +70,7 @@ pub struct OfferingDetail {
     pub season: Season,
     pub year: i16,
     pub faculty: Vec<FacultyRef>,
+    pub syllabus: Option<String>,
 }
 
 #[derive(Debug, Serialize)]
@@ -251,7 +252,7 @@ pub async fn create_offering(pool: &PgPool, course_code: &str, body: &CreateOffe
 
     let code = format!("{}{}", match &body.season { Season::M => "M", Season::S => "S" }, body.year);
     Ok(OfferingDetail {
-        id, code, season: body.season.clone(), year: body.year,
+        id, code, season: body.season.clone(), year: body.year, syllabus: None,
         faculty: frows.into_iter().map(|f| FacultyRef { id: f.id, slug: f.slug, name: f.name }).collect(),
     })
 }
@@ -285,7 +286,7 @@ pub async fn propose_offering(pool: &PgPool, course_code: &str, body: &CreateOff
 
     let code = format!("{}{}", match &body.season { Season::M => "M", Season::S => "S" }, body.year);
     Ok(OfferingDetail {
-        id, code, season: body.season.clone(), year: body.year,
+        id, code, season: body.season.clone(), year: body.year, syllabus: None,
         faculty: frows.into_iter().map(|f| FacultyRef { id: f.id, slug: f.slug, name: f.name }).collect(),
     })
 }
@@ -310,7 +311,7 @@ pub async fn restore_offering(pool: &PgPool, offering_id: &str) -> Result<(), Ap
 
 pub async fn update_offering_faculty(pool: &PgPool, offering_id: &str, faculty_ids: &[String]) -> Result<OfferingDetail, AppError> {
     let row = sqlx::query!(
-        r#"SELECT id, season as "season: Season", year FROM offerings WHERE id = $1 AND deleted_at IS NULL"#,
+        r#"SELECT id, season as "season: Season", year, syllabus FROM offerings WHERE id = $1 AND deleted_at IS NULL"#,
         offering_id
     )
     .fetch_optional(pool).await?.ok_or(AppError::NotFound)?;
@@ -333,7 +334,7 @@ pub async fn update_offering_faculty(pool: &PgPool, offering_id: &str, faculty_i
 
     let code = format!("{}{}", match &row.season { Season::M => "M", Season::S => "S" }, row.year);
     Ok(OfferingDetail {
-        id: row.id, code, season: row.season, year: row.year,
+        id: row.id, code, season: row.season, year: row.year, syllabus: row.syllabus,
         faculty: frows.into_iter().map(|f| FacultyRef { id: f.id, slug: f.slug, name: f.name }).collect(),
     })
 }
@@ -389,7 +390,7 @@ pub async fn get_by_code(pool: &PgPool, code: &str) -> Result<CourseDetail, AppE
     .ok_or(AppError::NotFound)?;
 
     let offering_rows = sqlx::query!(
-        r#"SELECT o.id as oid, o.season as "season: Season", o.year,
+        r#"SELECT o.id as oid, o.season as "season: Season", o.year, o.syllabus,
                   f.id as "fid?", f.slug as "fslug?", f.name as "fname?"
            FROM offerings o
            LEFT JOIN offering_faculty ofac ON ofac.offering_id = o.id
@@ -414,7 +415,7 @@ pub async fn get_by_code(pool: &PgPool, code: &str) -> Result<CourseDetail, AppE
                 faculty.push(FacultyRef { id: fid, slug: fslug, name: fname });
             }
             offerings.push(OfferingDetail {
-                id: r.oid, code, season: r.season, year: r.year, faculty,
+                id: r.oid, code, season: r.season, year: r.year, syllabus: r.syllabus, faculty,
             });
         }
     }

@@ -9,3 +9,4 @@ pub mod report;
 pub mod qa;
 pub mod draft;
 pub mod list;
+pub mod plan;

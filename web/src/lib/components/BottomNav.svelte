@@ -5,11 +5,13 @@
 	import IconUser from '@tabler/icons-svelte/icons/user';
 	import IconFlask from '@tabler/icons-svelte/icons/flask';
 	import IconPencil from '@tabler/icons-svelte/icons/pencil';
+	import IconCalendar from '@tabler/icons-svelte/icons/calendar';
 
 	const nav = [
 		{ id: 'courses', label: 'Courses', href: '/courses', icon: IconBook },
 		{ id: 'faculty', label: 'Faculty', href: '/faculty', icon: IconUser },
 		{ id: 'labs', label: 'Labs', href: '/labs', icon: IconFlask },
+		{ id: 'timetable', label: 'Timetable', href: '/timetable', icon: IconCalendar },
 		{ id: 'review', label: 'Review', href: '/review', icon: IconPencil }
 	];
 

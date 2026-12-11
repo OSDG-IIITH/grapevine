@@ -94,6 +94,7 @@ export interface Offering {
 	season: string;
 	year: number;
 	faculty: { id: string; name: string; slug?: string }[];
+	syllabus?: string | null;
 }
 
 export interface ProposedOfferingLean {
@@ -502,4 +503,40 @@ export interface AuditLogPage {
 	logs: AuditLog[];
 	total: number;
 	has_more: boolean;
+}
+
+export interface Meeting {
+	day: number;
+	starts: number;
+	ends: number;
+	lab: boolean;
+}
+
+export interface PlanSection {
+	name: string;
+	audience: string;
+	meetings: Meeting[];
+}
+
+export interface PlanCourse {
+	offering_id: string;
+	code: string;
+	name: string;
+	shortnames: string[];
+	ltpc: string | null;
+	half: 'full' | 'H1' | 'H2' | null;
+	faculty: string[];
+	sections: PlanSection[];
+}
+
+export interface Pick {
+	offering_id: string;
+	section: string;
+}
+
+export interface Plan {
+	season: string;
+	year: number;
+	courses: PlanCourse[];
+	picks: Pick[];
 }

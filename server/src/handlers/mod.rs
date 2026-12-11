@@ -11,3 +11,4 @@ pub mod qa;
 pub mod drafts;
 pub mod export;
 pub mod lists;
+pub mod plan;

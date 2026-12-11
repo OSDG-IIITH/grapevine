@@ -17,6 +17,7 @@
 	import { Textarea } from '$lib/components/ui/textarea/index.js';
 	import CourseReportModal from '$lib/components/CourseReportModal.svelte';
 	import ExternalReviewModal from '$lib/components/ExternalReviewModal.svelte';
+	import SyllabusModal from '$lib/components/SyllabusModal.svelte';
 	import QA from '$lib/components/QA.svelte';
 	import Pills from '$lib/components/Pills.svelte';
 	import { rendermarkdown } from '$lib/markdown';
@@ -37,6 +38,7 @@
 	let qcount = $state<number | undefined>(undefined);
 	let error = $state('');
 	let reportopen = $state(false);
+	let syllabusopen = $state(false);
 	let reportsubmitting = $state(false);
 
 	async function submitCourseReport(submission: CourseReportSubmission) {
@@ -359,6 +361,7 @@
 		tab === 'external' ? [] :
 		reviews.filter((r) => r.offering_id === tab)
 	);
+	const syllabus = $derived(course?.offerings.find((o) => o.syllabus));
 	const selectedoffering = $derived(course && tab !== 'all' && tab !== 'other' ? course.offerings.find((o) => o.id === tab) : null);
 
 	const PER_PAGE = 10;
@@ -412,6 +415,15 @@
 						{#each course.shortnames ?? [] as sn (sn)}
 							<span class="rounded-[5px] border border-[var(--border)] px-2 py-[3px] text-[12px] text-[var(--fg-3)]" style="font-family: var(--mono);">{sn}</span>
 						{/each}
+						{#if syllabus}
+							<button
+								type="button"
+								aria-label="Open syllabus"
+								onclick={() => (syllabusopen = true)}
+								class="rounded-[5px] border border-[var(--accent-dim)] bg-[var(--accent-dimmer)] px-2 py-[3px] text-[12px] text-[var(--accent-2)] transition-[background,border-color] duration-[120ms] hover:border-[var(--accent-line)] hover:bg-[var(--accent-bg)]"
+								style="font-family: var(--mono);"
+							>Syllabus</button>
+						{/if}
 					</div>
 				{/if}
 			</div>
@@ -981,6 +993,10 @@
 		<div class="text-[13px] text-[var(--fg-3)]">Loading…</div>
 	{/if}
 </div>
+
+{#if syllabusopen && course && syllabus}
+	<SyllabusModal code={course.code} offering={syllabus} onclose={() => (syllabusopen = false)} />
+{/if}
 
 {#if reportopen && course}
 	<CourseReportModal {course} faculty={allfaculty} initialofferingid={selectedoffering?.id} submitting={reportsubmitting} onclose={() => { if (!reportsubmitting) reportopen = false; }} onsubmit={submitCourseReport} />
