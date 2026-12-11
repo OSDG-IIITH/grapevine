@@ -21,3 +21,8 @@ export function ago(t: string | number, now = Date.now()): string {
 	if (s < 86400 * 30) return `${Math.floor(s / 86400)}d ago`;
 	return new Date(t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
 }
+
+/** term label like "Spring 2027" */
+export function term(season: string, year: number): string {
+	return `${season === 'M' ? 'Monsoon' : 'Spring'} ${year < 100 ? 2000 + year : year}`;
+}

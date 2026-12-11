@@ -12,6 +12,33 @@ export interface CourseLean {
 	content: number;
 }
 
+export interface ListLean {
+	slug: string;
+	title: string;
+	kind: 'semester' | 'electives';
+	season: string;
+	year: number;
+	count: number;
+}
+
+export interface ListItem {
+	course: CourseLean | null;
+	label: string | null;
+	ref: string | null;
+	reftitle: string | null;
+	note: string;
+}
+
+export interface ListDetail {
+	slug: string;
+	title: string;
+	description: string;
+	kind: 'semester' | 'electives';
+	season: string;
+	year: number;
+	sections: { title: string; items: ListItem[] }[];
+}
+
 export interface FacultyLean {
 	id: string;
 	name: string;

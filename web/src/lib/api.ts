@@ -13,7 +13,8 @@ import type {
 	AuditLog, AuditLogPage, LegacyCourseReview, LegacyAdvisorReview,
 	ExternalCourseReview, ExternalAdvisorReview,
 	AdminExternalCourseReview, AdminExternalAdvisorReview,
-	Question, QaTarget, QaSort
+	Question, QaTarget, QaSort,
+	ListLean, ListDetail
 } from './types';
 
 const BASE = PUBLIC_API_URL || '/grapevine/api';
@@ -97,6 +98,15 @@ export async function getCourses(params?: { q?: string; instructor?: string; sea
 	const cached = lsread<CourseLean[]>(`courses${qs}`);
 	if (cached) { toast.info('Offline — showing cached courses'); return cached; }
 	return null;
+}
+
+export async function getLists(): Promise<ListLean[] | null> {
+	return apifetch<ListLean[]>('/lists');
+}
+
+export async function getList(slug: string, season?: string, year?: number): Promise<ListDetail | null> {
+	const qs = season && year ? `?season=${season}&year=${year}` : '';
+	return apifetch<ListDetail>(`/lists/${encodeURIComponent(slug)}${qs}`);
 }
 
 export async function getCourse(code: string): Promise<CourseDetail | null> {

@@ -34,7 +34,7 @@ pub struct PatchCourse {
 
 
 
-#[derive(Debug, Serialize)]
+#[derive(Debug, Serialize, Clone)]
 pub struct CourseLean {
     pub id: String,
     pub code: String,

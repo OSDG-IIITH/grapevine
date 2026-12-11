@@ -1,0 +1,452 @@
+[
+  {
+    "season": "S",
+    "year": 27,
+    "lists": [
+      {
+        "slug": "1-2-cse",
+        "title": "1-2 CSE & CSD",
+        "kind": "semester",
+        "sections": [{ "items": [
+          { "course": "CS1.201" },
+          { "course": "CS2.201" },
+          { "course": "CS6.201", "note": "H" },
+          { "course": "CS3.303" },
+          { "course": "MA2.101" }
+        ]}]
+      },
+      {
+        "slug": "1-2-ece",
+        "title": "1-2 ECE & ECD",
+        "kind": "semester",
+        "sections": [{ "items": [
+          { "course": "EC2.103" },
+          { "course": "EC5.102" },
+          { "course": "CS1.201" },
+          { "course": "MA2.101" }
+        ]}]
+      },
+      {
+        "slug": "1-2-cnd",
+        "title": "1-2 CND",
+        "kind": "semester",
+        "sections": [{ "items": [
+          { "course": "CS1.201" },
+          { "course": "CS6.201", "note": "H" },
+          { "course": "MA2.101" },
+          { "course": "SC4.102", "note": "H1" },
+          { "course": "SC1.102", "note": "H1" },
+          { "course": "SC1.101", "note": "H2" },
+          { "course": "SC2.101" }
+        ]}]
+      },
+      {
+        "slug": "1-2-cld",
+        "title": "1-2 CLD",
+        "kind": "semester",
+        "sections": [{ "items": [
+          { "course": "CS1.201" },
+          { "course": "CS2.201" },
+          { "course": "CS6.201", "note": "H" },
+          { "course": "MA2.101" },
+          { "course": "CL1.102" },
+          { "course": "CL3.101" }
+        ]}]
+      },
+      {
+        "slug": "1-2-chd",
+        "title": "1-2 CHD",
+        "kind": "semester",
+        "sections": [{ "items": [
+          { "course": "CS1.201" },
+          { "course": "CS6.201", "note": "H" },
+          { "course": "MA2.101" },
+          { "course": "HS8.101" },
+          { "course": "HS0.201" }
+        ]}]
+      },
+      {
+        "slug": "1-2-cgd",
+        "title": "1-2 CGD",
+        "kind": "semester",
+        "sections": [{ "items": [
+          { "course": "CS1.201" },
+          { "course": "CS2.201" },
+          { "course": "CS6.201", "note": "H" },
+          { "course": "CS3.303" },
+          { "course": "MA2.101" },
+          { "course": "GS0.301", "note": "H2" }
+        ]}]
+      },
+      {
+        "slug": "2-2-cse",
+        "title": "2-2 CSE & CSD",
+        "kind": "semester",
+        "description": "Lateral entry CSD (2K26) also takes one open elective.",
+        "sections": [{ "items": [
+          { "course": "CS6.301" },
+          { "course": "CS7.301" },
+          { "course": "HS8.102" },
+          { "course": "SC1.111" },
+          { "label": "Breadth electives", "ref": "ug2-breadth", "note": "3, at least one per bucket" }
+        ]}]
+      },
+      {
+        "slug": "2-2-ece",
+        "title": "2-2 ECE & ECD",
+        "kind": "semester",
+        "description": "Also lateral entry ECD (2K26).",
+        "sections": [{ "items": [
+          { "course": "EC5.203" },
+          { "course": "EC2.202" },
+          { "course": "EC2.204", "note": "H1" },
+          { "course": "HS8.102" },
+          { "label": "Foundation electives", "ref": "ug2-foundation", "note": "2, from different streams" }
+        ]}]
+      },
+      {
+        "slug": "2-2-cnd",
+        "title": "2-2 CND",
+        "kind": "semester",
+        "sections": [{ "items": [
+          { "course": "CS2.201" },
+          { "course": "CS6.301" },
+          { "course": "CS7.301" },
+          { "course": "SC1.204", "note": "H1" },
+          { "course": "SC1.205", "note": "H2" },
+          { "course": "SC2.203", "note": "H1" },
+          { "course": "SC2.202", "note": "H2" },
+          { "course": "SC4.111", "note": "H" }
+        ]}]
+      },
+      {
+        "slug": "2-2-cld",
+        "title": "2-2 CLD",
+        "kind": "semester",
+        "sections": [{ "items": [
+          { "course": "CL2.204" },
+          { "course": "CS7.401" },
+          { "course": "CS7.303", "note": "H1" },
+          { "course": "CS6.301" },
+          { "course": "CS7.301" },
+          { "course": "HS8.102" }
+        ]}]
+      },
+      {
+        "slug": "2-2-chd",
+        "title": "2-2 CHD",
+        "kind": "semester",
+        "sections": [{ "items": [
+          { "course": "CS2.201" },
+          { "course": "CS6.301" },
+          { "course": "CS7.301" },
+          { "course": "HS0.302" },
+          { "course": "HS7.301" },
+          { "course": "HS1.211", "note": "H1" }
+        ]}]
+      },
+      {
+        "slug": "2-2-cgd",
+        "title": "2-2 CGD",
+        "kind": "semester",
+        "sections": [{ "items": [
+          { "course": "GS1.401" },
+          { "course": "GS3.401" },
+          { "course": "CS6.301" },
+          { "course": "CS7.301" },
+          { "course": "HS8.102" },
+          { "label": "Breadth elective", "ref": "ug2-breadth", "note": "1, Theory/Foundations" }
+        ]}]
+      },
+      {
+        "slug": "ug2-breadth",
+        "title": "UG2 Breadth Electives",
+        "kind": "electives",
+        "description": "2 credits each, 90 seats. CSE/CSD take at least one from each bucket.",
+        "sections": [
+          { "title": "Theory/Foundations", "items": [
+            { "course": "CS8.301", "note": "H1" },
+            { "course": "EC5.205", "note": "H1" },
+            { "course": "CS1.305", "note": "H2" },
+            { "course": "CS9.312", "note": "H1" },
+            { "course": "CS1.306", "note": "H2" },
+            { "course": "EC5.207", "note": "H2" },
+            { "course": "CS6.303", "note": "H1" }
+          ]},
+          { "title": "Systems/Applications", "items": [
+            { "course": "CS7.303", "note": "H1" },
+            { "course": "CS4.302", "note": "H1, 45 seats" },
+            { "course": "CS9.311", "note": "H2" },
+            { "course": "CS7.302", "note": "H2" },
+            { "course": "CS3.307", "note": "H1" },
+            { "course": "GS0.301", "note": "H2" },
+            { "course": "EC4.202", "note": "H1, 20 seats" }
+          ]}
+        ]
+      },
+      {
+        "slug": "ug2-foundation",
+        "title": "UG2 ECE Foundation Electives",
+        "kind": "electives",
+        "description": "2 credits each. ECE/ECD/LED take two from different streams.",
+        "sections": [
+          { "title": "Signal Processing & Communication", "items": [
+            { "course": "EC5.205", "note": "H1" },
+            { "course": "EC5.206", "note": "H2" },
+            { "course": "EC5.207", "note": "H2" }
+          ]},
+          { "title": "Robotics", "items": [
+            { "course": "EC4.202", "note": "H1" }
+          ]},
+          { "title": "VLSI & Embedded Systems", "items": [
+            { "course": "EC2.206", "note": "H2" },
+            { "course": "EC2.207", "note": "H1" }
+          ]}
+        ]
+      },
+      {
+        "slug": "bouquet",
+        "title": "Bouquet",
+        "kind": "electives",
+        "description": "150 seats each.",
+        "sections": [
+          { "title": "Theory", "items": [
+            { "course": "CS1.404" },
+            { "course": "CS1.406" },
+            { "course": "CS8.401" }
+          ]},
+          { "title": "Systems", "items": [
+            { "course": "CS4.401", "note": "160 seats" },
+            { "course": "CS6.401" },
+            { "course": "CS3.401", "note": "needs operating systems" },
+            { "course": "CS1.403" }
+          ]},
+          { "title": "AI", "items": [
+            { "course": "CS7.403" },
+            { "course": "CS7.505" }
+          ]},
+          { "title": "CPS", "items": [
+            { "course": "EC4.404" }
+          ]},
+          { "title": "IT+X", "items": [
+            { "course": "GS2.503" }
+          ]}
+        ]
+      },
+      {
+        "slug": "ece-stream",
+        "title": "ECE Star/Stream Electives",
+        "kind": "electives",
+        "description": "Also count as CSE/open electives.",
+        "sections": [
+          { "title": "Signal Processing & Communication", "items": [
+            { "course": "CS7.505" },
+            { "course": "CS7.403" },
+            { "course": "CS1.502" },
+            { "course": "EC5.414" },
+            { "course": "EC5.408" },
+            { "course": "EC5.411" }
+          ]},
+          { "title": "VLSI & Embedded Systems", "items": [
+            { "course": "EC2.401" },
+            { "course": "EC2.502" },
+            { "course": "EC2.411" },
+            { "course": "EC2.412" }
+          ]},
+          { "title": "Robotics", "items": [
+            { "course": "CS7.505" },
+            { "course": "CS7.403" },
+            { "course": "EC4.403" },
+            { "course": "EC4.404" }
+          ]}
+        ]
+      },
+      {
+        "slug": "cse-open",
+        "title": "CSE/Open Electives",
+        "kind": "electives",
+        "sections": [{ "items": [
+          { "course": "CS7.401" },
+          { "course": "CS8.403" },
+          { "course": "CS8.402" },
+          { "course": "CS7.505" },
+          { "course": "CS3.404" },
+          { "course": "CG3.501" },
+          { "course": "CG3.403" },
+          { "course": "CG2.401", "note": "80 seats" },
+          { "course": "CS7.603" },
+          { "course": "GS2.503" },
+          { "course": "CG9.600", "note": "cognitive science students" },
+          { "course": "CS7.405" },
+          { "course": "GS1.401" },
+          { "course": "CL3.408", "note": "25 seats" },
+          { "course": "CL3.409", "note": "H2" },
+          { "course": "CS1.502" },
+          { "course": "CS7.506" },
+          { "course": "GS3.404" },
+          { "course": "GS1.502" },
+          { "course": "CL3.414" },
+          { "course": "CL3.413" },
+          { "course": "CG4.401" },
+          { "course": "EC5.411" },
+          { "course": "EC4.501" },
+          { "label": "Compilers for Machine Learning", "note": "new" },
+          { "label": "Micro and Nano Fabrication Technology Lab", "note": "new, one full day a week" }
+        ]}]
+      },
+      {
+        "slug": "open",
+        "title": "Open Electives",
+        "kind": "electives",
+        "sections": [{ "items": [
+          { "course": "CG5.405", "note": "H2" },
+          { "course": "CS6.504" },
+          { "course": "MA8.402", "note": "50 seats" },
+          { "course": "CS9.433", "note": "40 seats" },
+          { "course": "CS5.401" },
+          { "course": "CE8.401", "note": "40 seats" },
+          { "course": "CS9.441" },
+          { "course": "CS2.502" },
+          { "label": "Personal Financial Planning", "note": "new, H2" },
+          { "label": "Science and Literature", "note": "new" },
+          { "label": "Theory of Innovation: the UPI Experience", "note": "new, H1" },
+          { "label": "Cyber Law and Cyber Security", "note": "new, 30 seats" }
+        ]}]
+      },
+      {
+        "slug": "pdm",
+        "title": "PDM Electives",
+        "kind": "electives",
+        "description": "M.Tech PDM electives, open to others as open electives with 20 seats.",
+        "sections": [
+          { "title": "Design", "items": [
+            { "course": "PD1.411" },
+            { "course": "CS5.401" },
+            { "course": "PD2.406" }
+          ]},
+          { "title": "Business/Entrepreneurship", "items": [
+            { "course": "CS9.424" },
+            { "course": "PD2.403", "note": "H1" },
+            { "course": "PD2.502", "note": "H2" }
+          ]}
+        ]
+      },
+      {
+        "slug": "hss",
+        "title": "Humanities Electives",
+        "kind": "electives",
+        "description": "UG3 and UG4. Random selection, 50 seats unless noted.",
+        "sections": [{ "items": [
+          { "course": "HS3.304", "note": "25 seats" },
+          { "course": "HS4.303", "note": "40 seats" },
+          { "course": "HS3.305" },
+          { "course": "HS4.301", "note": "40 seats" },
+          { "course": "HS0.306" },
+          { "course": "HS1.302", "note": "40 seats" },
+          { "course": "HS8.304", "note": "40 seats" },
+          { "course": "HS1.209" },
+          { "course": "CS9.425" },
+          { "course": "HS7.301", "note": "25 seats" },
+          { "label": "Science and Literature", "note": "new" }
+        ]}]
+      },
+      {
+        "slug": "ethics",
+        "title": "Ethics 2",
+        "kind": "electives",
+        "description": "2 credits each, 50 seats. Random selection by preference; needs Basics of Ethics passed.",
+        "sections": [{ "items": [
+          { "course": "CS7.504", "note": "H1" },
+          { "course": "HS0.208", "note": "H2" },
+          { "course": "HS0.222", "note": "H1" },
+          { "course": "HS0.225", "note": "H1" },
+          { "course": "HS0.210", "note": "H2" },
+          { "course": "HS0.223", "note": "H2" },
+          { "course": "HS0.224", "note": "H2" }
+        ]}]
+      },
+      {
+        "slug": "math",
+        "title": "Math Electives",
+        "kind": "electives",
+        "description": "Random selection, 50 seats.",
+        "sections": [{ "items": [
+          { "course": "MA7.501" },
+          { "course": "CS1.502" },
+          { "course": "MA4.301" }
+        ]}]
+      },
+      {
+        "slug": "science",
+        "title": "Science Electives",
+        "kind": "electives",
+        "description": "Random selection.",
+        "sections": [{ "items": [
+          { "course": "SC4.411", "note": "20 seats" },
+          { "course": "SC2.301", "note": "40 seats" },
+          { "course": "SC2.316", "note": "50 seats" },
+          { "course": "SC1.308", "note": "150 seats" },
+          { "course": "SC1.420" },
+          { "course": "SC3.316" },
+          { "course": "SC2.315" },
+          { "label": "Condensed Matter Physics with Ultracold Atoms", "note": "new" }
+        ]}]
+      },
+      {
+        "slug": "chd",
+        "title": "CHD Electives",
+        "kind": "electives",
+        "sections": [{ "items": [
+          { "course": "HS3.304", "note": "25 seats" },
+          { "course": "HS4.303", "note": "40 seats" },
+          { "course": "HS3.305" },
+          { "course": "HS4.301", "note": "40 seats" },
+          { "course": "HS0.306" },
+          { "course": "HS1.302", "note": "40 seats" },
+          { "course": "HS8.304", "note": "40 seats" },
+          { "course": "HS1.209", "note": "50 seats" },
+          { "course": "CS9.425" },
+          { "label": "Science and Literature", "note": "new" }
+        ]}]
+      },
+      {
+        "slug": "cnd",
+        "title": "CND Electives",
+        "kind": "electives",
+        "sections": [{ "items": [
+          { "course": "SC4.411" },
+          { "course": "SC2.301" },
+          { "course": "SC2.316" },
+          { "course": "SC3.316" },
+          { "course": "SC1.420" },
+          { "course": "SC3.404" },
+          { "course": "SC3.410" },
+          { "label": "Condensed Matter Physics with Ultracold Atoms", "note": "new" }
+        ]}]
+      },
+      {
+        "slug": "cld",
+        "title": "CLD Electives",
+        "kind": "electives",
+        "sections": [{ "items": [
+          { "course": "CL5.401" },
+          { "course": "EC5.408" },
+          { "course": "CL3.408", "note": "25 seats" },
+          { "course": "CL3.409", "note": "H2" },
+          { "course": "CL3.406", "note": "H1, B.Tech CLD only" },
+          { "course": "CL3.414" },
+          { "course": "CL3.413", "note": "60 seats" }
+        ]}]
+      },
+      {
+        "slug": "cgd",
+        "title": "CGD Electives",
+        "kind": "electives",
+        "sections": [{ "items": [
+          { "course": "GS3.404" },
+          { "course": "GS1.502" }
+        ]}]
+      }
+    ]
+  }
+]

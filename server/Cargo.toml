@@ -8,6 +8,10 @@ default-run = "server"
 name = "seed"
 path = "src/bin/seed.rs"
 
+[[bin]]
+name = "lists"
+path = "src/bin/lists.rs"
+
 [dependencies]
 axum = "0.7"
 tokio = { version = "1", features = ["full"] }

@@ -2346,5 +2346,137 @@
     "name": "CCNSB Seminar",
     "description": "",
     "shortnames": []
+  },
+  {
+    "code": "CG4.401",
+    "name": "Music, Mind, and Technology",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "CL3.413",
+    "name": "Multimodal Natural Language Processing",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "CL3.414",
+    "name": "Topics in Architectures for NLP",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "CS2.502",
+    "name": "Hardware for AI",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "CS7.506",
+    "name": "Causal Inference",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "CS9.441",
+    "name": "Applied Attention Theory",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "EC2.411",
+    "name": "Advanced Devices",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "EC4.501",
+    "name": "Advances in Robotics and Control",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "GS1.502",
+    "name": "Digital Photogrammetry and UAV Data Processing",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "GS3.404",
+    "name": "Eco-Informatics",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "HS0.208",
+    "name": "Questions of Crime and Punishment in Literature",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "HS0.210",
+    "name": "Literature and the Ethics of Telling a Story",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "HS0.222",
+    "name": "Sustainable AI: Hardware, Software and Policy Landscape",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "HS0.223",
+    "name": "Thinking through Design and Use of Artefacts",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "HS0.224",
+    "name": "Algorithmic Ethics",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "HS0.225",
+    "name": "Ethics in Applied Linguistics Research",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "HS0.306",
+    "name": "Debates in Indian Philosophy",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "HS1.211",
+    "name": "Literary Translation: Theory and Practice",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "HS3.304",
+    "name": "Gutenberg Parenthesis",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "HS3.305",
+    "name": "Migrants and Migration in Modern South Asia",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "HS4.301",
+    "name": "Environment and Politics in India",
+    "description": "",
+    "shortnames": []
+  },
+  {
+    "code": "PD2.406",
+    "name": "Speculative Design",
+    "description": "",
+    "shortnames": []
   }
 ]
