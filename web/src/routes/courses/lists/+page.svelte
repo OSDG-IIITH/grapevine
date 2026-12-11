@@ -7,7 +7,7 @@
 	import { term } from '$lib/utils';
 	import Crumbs from '$lib/components/Crumbs.svelte';
 
-	const GROUPS = [['semester', 'Semesters'], ['electives', 'Electives']] as const;
+	const GROUPS = [['electives', 'Electives'], ['semester', 'Semesters']] as const;
 
 	let all = $state<ListLean[]>([]);
 	let picked = $state('');
@@ -70,14 +70,18 @@
 		{#if lists.length}
 			<section class="mb-8">
 				<h2 class="m-0 mb-3 text-[11px] font-normal uppercase tracking-[0.08em] text-[var(--fg-3)]" style="font-family: var(--mono);">{label}</h2>
-				<div class="grid grid-cols-1 gap-[10px] sm:grid-cols-2 lg:grid-cols-3">
+				<div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
 					{#each lists as l (l.slug)}
 						<a
 							href={href(l)}
-							class="flex items-center justify-between gap-3 rounded-[10px] border border-[var(--border)] bg-[var(--bg-2)] px-4 py-[14px] transition-[background,border-color] duration-[120ms] hover:border-[var(--border-strong)] hover:bg-[var(--bg-3)]"
+							class="flex min-h-[104px] flex-col justify-between gap-4 rounded-[10px] border border-[var(--border)] px-5 py-[18px] transition-[background,border-color,transform] duration-[180ms] hover:-translate-y-px hover:border-[var(--border-strong)] hover:bg-[var(--bg-3)]"
+							style="background: var(--bg-2); background-image: linear-gradient(180deg, rgba(107, 143, 111, 0.035), transparent 42%);"
 						>
-							<span class="text-[14px] font-medium text-[var(--fg)]">{l.title}</span>
-							<span class="text-[11px] text-[var(--fg-3)]" style="font-family: var(--mono);">{l.count}</span>
+							<span class="text-[16px] font-medium leading-[1.3] tracking-[-0.01em] text-[var(--fg)]">{l.title}</span>
+							<span class="flex items-center justify-between text-[11px] tracking-[0.04em] text-[var(--fg-3)]" style="font-family: var(--mono);">
+								<span>{l.count} courses</span>
+								<span class="text-[var(--fg-4)]">→</span>
+							</span>
 						</a>
 					{/each}
 				</div>

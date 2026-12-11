@@ -2,8 +2,8 @@
 	import { base } from '$app/paths';
 	import { goto } from '$app/navigation';
 	import { onMount } from 'svelte';
-	import { getCourses, getFaculty, createCourse } from '$lib/api';
-	import type { CourseLean, FacultyLean, CourseSort } from '$lib/types';
+	import { getCourses, getFaculty, createCourse, getLists } from '$lib/api';
+	import type { CourseLean, FacultyLean, CourseSort, ListLean } from '$lib/types';
 	import { currentUser } from '$lib/stores';
 	import BrowseCard from '$lib/components/BrowseCard.svelte';
 	import Pager from '$lib/components/Pager.svelte';
@@ -31,8 +31,13 @@
 	let newname = $state('');
 	let newdesc = $state('');
 	let saving = $state(false);
+	let lists = $state<ListLean[]>([]);
 
 	onMount(() => {
+		getLists().then((all) => {
+			const t = all?.[0];
+			lists = (all ?? []).filter((l) => l.kind === 'electives' && l.season === t?.season && l.year === t?.year).slice(0, 7);
+		});
 		const s = readurl(DEFAULTS);
 		const lssort = localStorage.getItem('sort_courses');
 		q = s.q; instructor = s.instructor; season = s.season; page = s.page;
@@ -128,12 +133,6 @@
 			</div>
 		</div>
 		<div class="flex items-center gap-2 self-start">
-			<a
-				href="{base}/courses/lists"
-				class="inline-flex items-center whitespace-nowrap rounded-[7px] border border-[var(--border-strong)] bg-[var(--bg-2)] px-[14px] py-2 text-[13px] font-medium text-[var(--fg-2)] transition-colors duration-[120ms] hover:bg-[var(--bg-3)] hover:text-[var(--fg)]"
-			>
-				Lists
-			</a>
 			{#if $currentUser?.is_admin}
 				<button
 					type="button"
@@ -158,6 +157,18 @@
 			</a>
 		</div>
 	</div>
+
+	{#if lists.length}
+		<nav class="mb-2 flex flex-wrap items-center gap-2" aria-label="Lists">
+			{#each lists as l (l.slug)}
+				<a
+					href="{base}/courses/lists/{l.slug}"
+					class="whitespace-nowrap rounded-[7px] border border-[var(--border)] bg-[var(--bg-2)] px-3 py-[7px] text-[13px] text-[var(--fg-2)] transition-colors duration-[120ms] hover:border-[var(--border-strong)] hover:bg-[var(--bg-3)] hover:text-[var(--fg)]"
+				>{l.title.replace(/ Electives$/, '')}</a>
+			{/each}
+			<a href="{base}/courses/lists" class="whitespace-nowrap px-2 py-[7px] text-[13px] text-[var(--accent-2)] transition-colors duration-[120ms] hover:text-[var(--fg)]">All lists →</a>
+		</nav>
+	{/if}
 
 	<!-- toolbar -->
 	<div class="mb-[22px] mt-[18px] flex flex-wrap items-center justify-between gap-3">
