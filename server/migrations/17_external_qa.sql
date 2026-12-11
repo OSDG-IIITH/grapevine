@@ -1,0 +1,11 @@
+ALTER TABLE questions
+  ALTER COLUMN user_id DROP NOT NULL,
+  ADD COLUMN source TEXT,
+  ADD COLUMN source_ref TEXT UNIQUE,
+  ADD CHECK (user_id IS NOT NULL OR source IS NOT NULL);
+
+ALTER TABLE answers
+  ALTER COLUMN user_id DROP NOT NULL,
+  ADD COLUMN source TEXT,
+  ADD COLUMN source_ref TEXT UNIQUE,
+  ADD CHECK (user_id IS NOT NULL OR source IS NOT NULL);

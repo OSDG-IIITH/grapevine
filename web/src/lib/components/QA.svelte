@@ -243,8 +243,10 @@
 	{/if}
 {/snippet}
 
-{#snippet author(a: { display_name: string } | null)}
-	{#if a}
+{#snippet author(a: { display_name: string } | null, source: string | null)}
+	{#if source}
+		<span class="rounded-[4px] border border-[var(--border)] px-[6px] py-[1px] text-[11px] text-[var(--fg-3)]" style="font-family: var(--mono);">{source}</span>
+	{:else if a}
 		<span class="text-[var(--fg-2)]">{a.display_name}</span>
 	{:else}
 		<span>anonymous</span>
@@ -254,7 +256,7 @@
 {#snippet answerrow(a: Answer)}
 	<div class="group py-[10px]">
 		<div class="flex flex-wrap items-center gap-[5px] text-[12px] text-[var(--fg-3)]">
-			{@render author(a.author)}
+			{@render author(a.author, a.source)}
 			{#if a.reviewer}
 				<span class="text-[var(--fg-4)]">·</span>
 				<span class="text-[var(--accent-2)]">took this {iscourse ? 'course' : 'advisor'}</span>
@@ -503,7 +505,7 @@
 								{q.answers.length === 0 ? 'No answers yet' : `${q.answers.length} ${q.answers.length === 1 ? 'answer' : 'answers'}`}
 							</button>
 							<span class="text-[var(--fg-4)]">·</span>
-							{@render author(q.author)}
+							{@render author(q.author, q.source)}
 							<span class="text-[var(--fg-4)]">·</span>
 							<span class="text-[11px]" style="font-family: var(--mono);">{fmtdate(q.created_at)}</span>
 							{#if q.edited_at}<span class="text-[var(--fg-4)]">· edited</span>{/if}

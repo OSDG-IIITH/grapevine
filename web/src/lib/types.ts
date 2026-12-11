@@ -190,6 +190,7 @@ export interface Answer {
 	user_vote: 1 | -1 | null;
 	mine: boolean;
 	reviewer: boolean;
+	source: string | null;
 	edited_at: string | null;
 	created_at: string;
 }
@@ -202,6 +203,7 @@ export interface Question {
 	votes: number;
 	voted: boolean;
 	mine: boolean;
+	source: string | null;
 	answers: Answer[];
 	edited_at: string | null;
 	created_at: string;

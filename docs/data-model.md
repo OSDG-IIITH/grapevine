@@ -63,16 +63,19 @@ advisor_review_flags
   unique (user_id, review_id)
 
 questions
-  id, user_id, course_id (nullable), faculty_id (nullable)
+  id, user_id (nullable), course_id (nullable), faculty_id (nullable)
   anonymous (bool)
   body (text, 10–500 chars), search (generated tsvector)
+  source (nullable, label for imported rows), source_ref (unique, nullable)
   edited_at, created_at, deleted_at, deleted_by
   -- exactly one of course_id, faculty_id is set
+  -- user_id or source is set; imported rows have no user
 
 answers
-  id, user_id, question_id, offering_id (nullable, course questions only)
+  id, user_id (nullable), question_id, offering_id (nullable, course questions only)
   anonymous (bool)
   body (text, 2–5000 chars), search (generated tsvector)
+  source (nullable), source_ref (unique, nullable)
   edited_at, created_at, deleted_at, deleted_by
   unique (user_id, question_id) where deleted_at is null
 

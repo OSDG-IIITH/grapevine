@@ -14,6 +14,7 @@ pub struct Question {
     pub votes: i64,
     pub voted: bool,
     pub mine: bool,
+    pub source: Option<String>,
     pub answers: Vec<Answer>,
     pub edited_at: Option<DateTime<Utc>>,
     pub created_at: DateTime<Utc>,
@@ -33,6 +34,7 @@ pub struct Answer {
     pub user_vote: Option<i16>,
     pub mine: bool,
     pub reviewer: bool,
+    pub source: Option<String>,
     pub edited_at: Option<DateTime<Utc>>,
     pub created_at: DateTime<Utc>,
 }
@@ -86,6 +88,11 @@ fn checkanswer(body: &str) -> Result<String, AppError> {
     checkbody(body, 2, 5000, "answer")
 }
 
+fn authorref(anonymous: bool, id: Option<String>, name: Option<String>) -> Option<AuthorRef> {
+    if anonymous { return None; }
+    Some(AuthorRef { id: id?, display_name: name? })
+}
+
 /// questions for a course or faculty, with answers inlined
 pub async fn list(
     pool: &PgPool,
@@ -96,17 +103,17 @@ pub async fn list(
     sort: Option<&str>,
 ) -> Result<Vec<Question>, AppError> {
     let rows = sqlx::query!(
-        r#"SELECT q.id, q.user_id, q.anonymous, q.body,
+        r#"SELECT q.id, q.user_id as "user_id?", q.anonymous, q.body, q.source,
                   q.edited_at as "edited_at?: DateTime<Utc>",
                   q.created_at as "created_at!: DateTime<Utc>",
-                  u.display_name,
+                  u.display_name as "display_name?",
                   (SELECT COUNT(*) FROM question_votes v WHERE v.question_id = q.id) as "votes!",
                   EXISTS (SELECT 1 FROM question_votes v WHERE v.question_id = q.id AND v.user_id = $3) as "voted!",
                   CASE WHEN $4::text IS NULL THEN 0
                        ELSE ts_rank(q.search, websearch_to_tsquery('english', $4)) + word_similarity($4, q.body)
                   END::real as "rank!"
            FROM questions q
-           JOIN users u ON u.id = q.user_id
+           LEFT JOIN users u ON u.id = q.user_id
            WHERE q.deleted_at IS NULL
              AND ($1::text IS NULL OR q.course_id = $1)
              AND ($2::text IS NULL OR q.faculty_id = $2)
@@ -125,10 +132,10 @@ pub async fn list(
     let mut answers = answers_for(pool, &ids, user_id).await?;
 
     let mut out: Vec<(f32, Question)> = rows.into_iter().map(|r| {
-        let (mine, author) = (r.user_id == user_id, (!r.anonymous).then(|| AuthorRef { id: r.user_id, display_name: r.display_name }));
+        let (mine, author) = (r.user_id.as_deref() == Some(user_id), authorref(r.anonymous, r.user_id, r.display_name));
         let list = answers.remove(&r.id).unwrap_or_default();
         (r.rank, Question { id: r.id, author, anonymous: r.anonymous, body: r.body, votes: r.votes, voted: r.voted,
-            mine, answers: list, edited_at: r.edited_at, created_at: r.created_at })
+            mine, source: r.source, answers: list, edited_at: r.edited_at, created_at: r.created_at })
     }).collect();
 
     if sort == Some("unanswered") {
@@ -147,10 +154,10 @@ pub async fn list(
 
 async fn answers_for(pool: &PgPool, ids: &[String], user_id: &str) -> Result<std::collections::HashMap<String, Vec<Answer>>, AppError> {
     let rows = sqlx::query!(
-        r#"SELECT a.id, a.question_id, a.offering_id, a.user_id, a.anonymous, a.body,
+        r#"SELECT a.id, a.question_id, a.offering_id, a.user_id as "user_id?", a.anonymous, a.body, a.source,
                   a.edited_at as "edited_at?: DateTime<Utc>",
                   a.created_at as "created_at!: DateTime<Utc>",
-                  u.display_name,
+                  u.display_name as "display_name?",
                   COALESCE(SUM(v.vote), 0)::bigint as "score!",
                   COALESCE(SUM(CASE WHEN v.vote = 1 THEN 1 ELSE 0 END), 0)::bigint as "upvotes!",
                   COALESCE(SUM(CASE WHEN v.vote = -1 THEN 1 ELSE 0 END), 0)::bigint as "downvotes!",
@@ -161,7 +168,7 @@ async fn answers_for(pool: &PgPool, ids: &[String], user_id: &str) -> Result<std
                               WHERE ar.user_id = a.user_id AND ar.faculty_id = q.faculty_id AND ar.deleted_at IS NULL)) as "reviewer!"
            FROM answers a
            JOIN questions q ON q.id = a.question_id
-           JOIN users u ON u.id = a.user_id
+           LEFT JOIN users u ON u.id = a.user_id
            LEFT JOIN answer_votes v ON v.answer_id = a.id
            LEFT JOIN answer_votes uv ON uv.answer_id = a.id AND uv.user_id = $2
            WHERE a.question_id = ANY($1) AND a.deleted_at IS NULL
@@ -174,11 +181,11 @@ async fn answers_for(pool: &PgPool, ids: &[String], user_id: &str) -> Result<std
 
     let mut map: std::collections::HashMap<String, Vec<Answer>> = std::collections::HashMap::new();
     for r in rows {
-        let (mine, author) = (r.user_id == user_id, (!r.anonymous).then(|| AuthorRef { id: r.user_id, display_name: r.display_name }));
+        let (mine, author) = (r.user_id.as_deref() == Some(user_id), authorref(r.anonymous, r.user_id, r.display_name));
         map.entry(r.question_id.clone()).or_default().push(Answer {
             id: r.id, question_id: r.question_id, offering_id: r.offering_id, author, anonymous: r.anonymous,
             body: r.body, score: r.score, upvotes: r.upvotes, downvotes: r.downvotes, user_vote: r.user_vote,
-            mine, reviewer: r.reviewer, edited_at: r.edited_at, created_at: r.created_at,
+            mine, reviewer: r.reviewer, source: r.source, edited_at: r.edited_at, created_at: r.created_at,
         });
     }
     Ok(map)
