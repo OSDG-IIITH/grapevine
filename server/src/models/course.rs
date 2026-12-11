@@ -109,7 +109,7 @@ fn fasc(a: f64, b: f64) -> std::cmp::Ordering {
     }
 }
 
-pub async fn list(pool: &PgPool, q: Option<&str>, instructor: Option<&str>, sort: Option<&str>) -> Result<Vec<CourseLean>, AppError> {
+pub async fn list(pool: &PgPool, q: Option<&str>, instructor: Option<&str>, season: Option<&str>, sort: Option<&str>) -> Result<Vec<CourseLean>, AppError> {
     let pattern = q.map(|s| format!("%{}%", s));
     let rows = sqlx::query!(
         r#"SELECT c.id, c.code, c.name, c.shortnames,
@@ -131,10 +131,15 @@ pub async fn list(pool: &PgPool, q: Option<&str>, instructor: Option<&str>, sort
                JOIN faculty f ON f.id = ofac.faculty_id
                WHERE oi.course_id = c.id AND oi.approved = true AND oi.deleted_at IS NULL AND f.slug = $2
              ))
+             AND ($3::text IS NULL OR EXISTS (
+               SELECT 1 FROM offerings os
+               WHERE os.course_id = c.id AND os.approved = true AND os.deleted_at IS NULL AND os.season::text = $3
+             ))
            GROUP BY c.id, c.code, c.name, c.shortnames
            ORDER BY c.name"#,
         pattern,
-        instructor
+        instructor,
+        season
     )
     .fetch_all(pool)
     .await?;

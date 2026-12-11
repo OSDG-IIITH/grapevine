@@ -275,10 +275,6 @@
 			<div class="flex-1 overflow-y-auto p-5">
 				{#if tab === 'export'}
 					<div class="flex h-full flex-col gap-4">
-						<p class="text-[13px] leading-[1.6] text-[var(--fg-3)]">
-							Every review and answered question as one Markdown file, ready for an LLM.
-						</p>
-
 						<div class="inline-flex self-start rounded-[8px] border border-[var(--border-2)] p-[3px]" style="background: var(--bg-inset);">
 							{#each [['all', 'Everything'], ['pick', 'Selected']] as [id, label]}
 								<button

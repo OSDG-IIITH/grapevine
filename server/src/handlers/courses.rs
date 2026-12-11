@@ -26,6 +26,7 @@ pub async fn create(
 pub struct SearchQuery {
     q: Option<String>,
     instructor: Option<String>,
+    season: Option<String>,
     sort: Option<String>,
 }
 
@@ -33,7 +34,7 @@ pub async fn list(
     State(s): State<AppState>,
     Query(q): Query<SearchQuery>,
 ) -> Result<Json<Vec<course::CourseLean>>, AppError> {
-    Ok(Json(course::list(&s.pool, q.q.as_deref(), q.instructor.as_deref(), q.sort.as_deref()).await?))
+    Ok(Json(course::list(&s.pool, q.q.as_deref(), q.instructor.as_deref(), q.season.as_deref(), q.sort.as_deref()).await?))
 }
 
 pub async fn get(

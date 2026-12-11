@@ -6,13 +6,29 @@
 	import { currentUser } from '$lib/stores';
 	import BrowseCard from '$lib/components/BrowseCard.svelte';
 	import Pager from '$lib/components/Pager.svelte';
+	import { onMount } from 'svelte';
 	import { toast } from 'svelte-sonner';
+	import { readurl, writeurl, fit } from '$lib/browse';
 
-	const PER_PAGE = 9;
+	const DEFAULTS = { q: '', page: 1 };
 
 	let all = $state<LabLean[]>([]);
 	let q = $state('');
 	let page = $state(1);
+	let ready = $state(false);
+	let w = $state(0);
+	let h = $state(0);
+	const perpage = $derived(fit(w, h));
+
+	onMount(() => {
+		const s = readurl(DEFAULTS);
+		q = s.q; page = s.page;
+		ready = true;
+	});
+
+	$effect(() => {
+		if (ready) writeurl({ q, page }, DEFAULTS);
+	});
 
 	let adding = $state(false);
 	let newname = $state('');
@@ -31,8 +47,9 @@
 		})
 	);
 
-	const totalpages = $derived(Math.max(1, Math.ceil(filtered.length / PER_PAGE)));
-	const visible = $derived(filtered.slice((page - 1) * PER_PAGE, page * PER_PAGE));
+	const totalpages = $derived(Math.max(1, Math.ceil(filtered.length / perpage)));
+	const current = $derived(Math.min(page, totalpages));
+	const visible = $derived(filtered.slice((current - 1) * perpage, current * perpage));
 
 	function openadding() {
 		newname = '';
@@ -57,6 +74,8 @@
 <svelte:head>
 	<title>Labs · grapevine</title>
 </svelte:head>
+
+<svelte:window bind:innerWidth={w} bind:innerHeight={h} />
 
 <div class="mx-auto w-full max-w-[1180px] px-4 pb-[120px] pt-10 sm:px-8" style="animation: fadeUp 280ms cubic-bezier(.2,.6,.2,1) both;">
 
@@ -121,7 +140,7 @@
 		</div>
 	{/if}
 
-	<Pager {page} totalpages={totalpages} totalitems={filtered.length} onchange={(p) => (page = p)} />
+	<Pager page={current} totalpages={totalpages} totalitems={filtered.length} onchange={(p) => (page = p)} />
 </div>
 
 <!-- add lab modal -->

@@ -77,10 +77,11 @@ const listCache = {
 	}
 };
 
-export async function getCourses(params?: { q?: string; instructor?: string; sort?: string }): Promise<CourseLean[] | null> {
+export async function getCourses(params?: { q?: string; instructor?: string; season?: string; sort?: string }): Promise<CourseLean[] | null> {
 	const p = new URLSearchParams();
 	if (params?.q?.trim()) p.set('q', params.q.trim());
 	if (params?.instructor) p.set('instructor', params.instructor);
+	if (params?.season) p.set('season', params.season);
 	if (params?.sort) p.set('sort', params.sort);
 	const qs = p.size ? `?${p}` : '';
 
