@@ -7,14 +7,17 @@
 	import IconEye from '@tabler/icons-svelte/icons/eye';
 	import IconEyeOff from '@tabler/icons-svelte/icons/eye-off';
 	import IconLink from '@tabler/icons-svelte/icons/link';
+	import IconFileExport from '@tabler/icons-svelte/icons/file-export';
+	import IconSearch from '@tabler/icons-svelte/icons/search';
+	import { SvelteSet } from 'svelte/reactivity';
 	import { currentUser } from '$lib/stores';
-	import { changePassword, newRecoveryCode, updateSecurityQuestion, casLinkUrl, unlinkCas, getMe } from '$lib/api';
+	import { changePassword, newRecoveryCode, updateSecurityQuestion, casLinkUrl, unlinkCas, getMe, getCourses, getFaculty, exportKnowledge } from '$lib/api';
 	import type { AuthUser } from '$lib/types';
 
 	interface Props { onclose: () => void; user: AuthUser; }
 	let { onclose, user }: Props = $props();
 
-	type Tab = 'password' | 'question' | 'code' | 'cas';
+	type Tab = 'password' | 'question' | 'code' | 'cas' | 'export';
 	let tab = $state<Tab>('password');
 
 	// ── password tab ─────────────────────────────
@@ -142,6 +145,58 @@
 		codedone = true;
 	}
 
+	// ── export tab ───────────────────────────────
+	type Item = { key: string; id: string; name: string; tag: string; find: string };
+	let scope = $state<'all' | 'pick'>('all');
+	let items = $state<Item[]>([]);
+	let find = $state('');
+	let busy = $state(false);
+	const picked = new SvelteSet<string>();
+
+	const shown = $derived.by(() => {
+		const q = find.trim().toLowerCase();
+		return q ? items.filter(i => i.find.includes(q)) : items;
+	});
+
+	$effect(() => {
+		if (tab !== 'export' || items.length) return;
+		Promise.all([getCourses(), getFaculty()]).then(([cs, fs]) => {
+			items = [
+				...(cs ?? []).map(c => ({ key: `c:${c.code}`, id: c.code, name: c.name, tag: c.code, find: [c.code, c.name, ...c.shortnames].join(' ').toLowerCase() })),
+				...(fs ?? []).map(f => ({ key: `f:${f.slug}`, id: f.slug, name: f.name, tag: 'faculty', find: f.name.toLowerCase() }))
+			];
+		});
+	});
+
+	function toggle(key: string) {
+		if (picked.has(key)) picked.delete(key); else picked.add(key);
+	}
+
+	async function runexport(copy: boolean) {
+		const keys = scope === 'pick' ? [...picked] : [];
+		const ids = (p: string) => keys.filter(k => k.startsWith(p)).map(k => k.slice(2));
+		busy = true;
+		const job = exportKnowledge(ids('c:'), ids('f:'));
+		try {
+			if (copy) {
+				const blob = job.then(t => new Blob([t ?? ''], { type: 'text/plain' }));
+				await navigator.clipboard.write([new ClipboardItem({ 'text/plain': blob })]);
+				if (await job) toast.success('Copied to clipboard');
+				return;
+			}
+			const text = await job;
+			if (text === null) return;
+			const url = URL.createObjectURL(new Blob([text], { type: 'text/markdown' }));
+			const a = document.createElement('a');
+			a.href = url; a.download = `grapevine-${new Date().toISOString().slice(0, 10)}.md`; a.click();
+			URL.revokeObjectURL(url);
+		} catch {
+			toast.error('Could not copy. Use Download instead.');
+		} finally {
+			busy = false;
+		}
+	}
+
 	// ── portal ───────────────────────────────────
 	function portal(node: HTMLElement) {
 		document.body.appendChild(node);
@@ -160,6 +215,7 @@
 		{ id: 'question' as Tab, label: 'Security question', Icon: IconHelpCircle  },
 		{ id: 'code'     as Tab, label: 'Recovery code',     Icon: IconKey         },
 		{ id: 'cas'      as Tab, label: 'CAS link',          Icon: IconLink        },
+		{ id: 'export'   as Tab, label: 'Export reviews',    Icon: IconFileExport  },
 	];
 </script>
 
@@ -217,7 +273,87 @@
 
 			<!-- content — scrollable if content overflows fixed height -->
 			<div class="flex-1 overflow-y-auto p-5">
-				{#if tab === 'password'}
+				{#if tab === 'export'}
+					<div class="flex h-full flex-col gap-4">
+						<p class="text-[13px] leading-[1.6] text-[var(--fg-3)]">
+							Every review and answered question as one Markdown file, ready for an LLM.
+						</p>
+
+						<div class="inline-flex self-start rounded-[8px] border border-[var(--border-2)] p-[3px]" style="background: var(--bg-inset);">
+							{#each [['all', 'Everything'], ['pick', 'Selected']] as [id, label]}
+								<button
+									type="button"
+									onclick={() => (scope = id as 'all' | 'pick')}
+									class="rounded-[6px] px-[12px] py-[5px] text-[13px] transition-[background,color] duration-[100ms]"
+									style={scope === id ? 'background: var(--bg-3); color: var(--fg);' : 'color: var(--fg-3);'}
+								>{label}</button>
+							{/each}
+						</div>
+
+						{#if scope === 'pick'}
+							<div class="flex min-h-0 flex-1 flex-col overflow-hidden rounded-[8px] border border-[var(--border-2)]">
+								<div class="relative border-b border-[var(--border)]">
+									<IconSearch size={14} stroke={1.6} class="pointer-events-none absolute left-[12px] top-1/2 -translate-y-1/2 text-[var(--fg-4)]" />
+									<input
+										type="text"
+										bind:value={find}
+										placeholder="Search courses and faculty"
+										aria-label="Search courses and faculty"
+										class="w-full bg-transparent py-[9px] pl-[34px] pr-[13px] text-[13px] text-[var(--fg)] outline-none placeholder:text-[var(--fg-4)]"
+									/>
+								</div>
+								<div class="flex-1 overflow-y-auto p-1" style="scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent;">
+									{#each shown as i (i.key)}
+										{@const on = picked.has(i.key)}
+										<button
+											type="button"
+											onclick={() => toggle(i.key)}
+											aria-pressed={on}
+											class="flex w-full items-center gap-[10px] rounded-[6px] px-[10px] py-[7px] text-left transition-colors duration-[80ms] hover:bg-[var(--bg-3)]"
+										>
+											<span
+												class="inline-flex size-[14px] shrink-0 items-center justify-center rounded-[4px] border"
+												style={on ? 'background: var(--accent); border-color: var(--accent);' : 'border-color: var(--border-strong);'}
+											>
+												{#if on}
+													<svg width="9" height="9" viewBox="0 0 12 12" fill="none" stroke="#0f1612" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5l2.5 2.5 4.5-5"/></svg>
+												{/if}
+											</span>
+											<span class="flex-1 truncate text-[13px] {on ? 'text-[var(--fg)]' : 'text-[var(--fg-2)]'}">{i.name}</span>
+											<span class="shrink-0 text-[11px] text-[var(--fg-4)]" style="font-family: var(--mono);">{i.tag}</span>
+										</button>
+									{:else}
+										<p class="px-[10px] py-[7px] text-[13px] text-[var(--fg-4)]">{items.length ? 'No matches' : 'Loading…'}</p>
+									{/each}
+								</div>
+							</div>
+						{/if}
+
+						<div class="mt-auto flex items-center justify-end gap-2">
+							{#if scope === 'pick'}
+								<span class="mr-auto text-[11px] uppercase tracking-[0.08em] text-[var(--fg-4)]" style="font-family: var(--mono);">{picked.size} selected</span>
+							{/if}
+							<button
+								type="button"
+								onclick={() => runexport(true)}
+								disabled={busy || (scope === 'pick' && !picked.size)}
+								class="inline-flex items-center rounded-[8px] border border-[var(--border-2)] bg-[var(--bg-3)] px-[14px] py-[9px] text-[13px] text-[var(--fg-2)] transition-[background,border-color,color,opacity] duration-[120ms] hover:border-[var(--border-strong)] hover:bg-[var(--bg-4)] hover:text-[var(--fg)] disabled:cursor-not-allowed disabled:opacity-40"
+							>
+								Copy
+							</button>
+							<button
+								type="button"
+								onclick={() => runexport(false)}
+								disabled={busy || (scope === 'pick' && !picked.size)}
+								class="inline-flex items-center rounded-[8px] border px-[14px] py-[9px] text-[13px] font-semibold transition-[background,border-color,opacity] duration-[120ms] disabled:cursor-not-allowed disabled:opacity-40"
+								style="background: linear-gradient(180deg,#7ea583 0%,#6b8f6f 100%); border-color: #4d6e51; color: #0f1612; box-shadow: inset 0 1px 0 rgba(255,255,255,0.18), 0 1px 0 rgba(0,0,0,0.25);"
+							>
+								{busy ? 'Exporting…' : 'Download .md'}
+							</button>
+						</div>
+					</div>
+
+				{:else if tab === 'password'}
 					{#if user.auth_method === 'cas'}
 						<p class="text-[13px] leading-[1.6] text-[var(--fg-3)]">
 							Your account uses CAS.

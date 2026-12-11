@@ -421,6 +421,21 @@ export async function updateSecurityQuestion(question: string | null, answer: st
 	return apivoid('/me/security-question', json({ question, answer }, 'PATCH'));
 }
 
+/** fetch the review knowledge base as markdown, limited to picked courses and faculty when given */
+export async function exportKnowledge(courses: string[], faculty: string[]): Promise<string | null> {
+	const p = new URLSearchParams();
+	if (courses.length) p.set('courses', courses.join(','));
+	if (faculty.length) p.set('faculty', faculty.join(','));
+	try {
+		const res = await fetch(`${BASE}/export${p.size ? `?${p}` : ''}`, { credentials: 'include' });
+		if (!res.ok) { toast.error(await res.text()); return null; }
+		return res.text();
+	} catch {
+		toast.error('Network error — is the backend running?');
+		return null;
+	}
+}
+
 export async function exportSeedData(): Promise<{ labs: unknown[]; faculty: unknown[]; courses: unknown[]; offerings: unknown[] } | null> {
 	return apifetch('/admin/export');
 }
