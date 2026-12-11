@@ -5,6 +5,8 @@
 	import type { Plan, PlanCourse, Pick } from '$lib/types';
 	import { term } from '$lib/utils';
 	import { DAYS, SLOTS, START, END, HUES, type Chosen, hhmm, credits, when, clashes, layout, score } from '$lib/plan';
+	import { calendar } from '$lib/calendar';
+	import { ics, download } from '$lib/ics';
 	import Crumbs from '$lib/components/Crumbs.svelte';
 
 	const K = 1.15;
@@ -47,6 +49,14 @@
 	const halved = $derived(chosen.some((c) => c.course.half === 'H1' || c.course.half === 'H2'));
 	const days = $derived(layout(chosen.filter((c) => c.course.half !== (half === 'H1' ? 'H2' : 'H1'))));
 	const total = $derived(chosen.reduce((n, c) => n + credits(c.course.ltpc), 0));
+
+	const cal = $derived(plan ? calendar(plan.season, plan.year) : null);
+
+	function exportics() {
+		if (!plan || !cal) return;
+		const name = term(plan.season, plan.year);
+		download(ics(chosen, cal, `${name} timetable`), `${name.toLowerCase().replace(' ', '-')}-timetable.ics`);
+	}
 
 	function save() {
 		if (plan) savePicks(plan.season, plan.year, picks);
@@ -140,8 +150,23 @@
 				{/if}
 			</div>
 			<section class="min-w-0 xl:col-start-2 xl:row-span-2 xl:row-start-1">
-				{#if halved}
-					<div class="mb-3 flex justify-end">
+				{#if halved || (cal && chosen.length)}
+					<div class="mb-3 flex items-center justify-end gap-2">
+						{#if cal && chosen.length}
+							<button
+								type="button"
+								onclick={exportics}
+								title="Download your timetable as a calendar file for Google Calendar, Apple Calendar or Outlook"
+								class="inline-flex items-center gap-[6px] rounded-[7px] border border-[var(--border)] px-[10px] py-[5px] text-[11px] text-[var(--fg-3)] transition-[color,background] duration-[120ms] hover:bg-[var(--bg-3)] hover:text-[var(--fg)]"
+								style="font-family: var(--mono);"
+							>
+								<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14" />
+								</svg>
+								Export .ics
+							</button>
+						{/if}
+						{#if halved}
 						<div class="inline-flex rounded-[7px] border border-[var(--border)] p-[2px]" role="group" aria-label="Half of semester">
 							{#each ['H1', 'H2'] as const as h (h)}
 								<button
@@ -153,6 +178,7 @@
 								>{h}</button>
 							{/each}
 						</div>
+						{/if}
 					</div>
 				{/if}
 
