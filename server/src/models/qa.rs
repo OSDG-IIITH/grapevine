@@ -103,7 +103,7 @@ pub async fn list(
     sort: Option<&str>,
 ) -> Result<Vec<Question>, AppError> {
     let rows = sqlx::query!(
-        r#"SELECT q.id, q.user_id as "user_id?", q.anonymous, q.body, q.source,
+        r#"SELECT q.id as "id!", q.user_id as "user_id?", q.anonymous as "anonymous!", q.body as "body!", q.source,
                   q.edited_at as "edited_at?: DateTime<Utc>",
                   q.created_at as "created_at!: DateTime<Utc>",
                   u.display_name as "display_name?",
@@ -154,7 +154,7 @@ pub async fn list(
 
 async fn answers_for(pool: &PgPool, ids: &[String], user_id: &str) -> Result<std::collections::HashMap<String, Vec<Answer>>, AppError> {
     let rows = sqlx::query!(
-        r#"SELECT a.id, a.question_id, a.offering_id, a.user_id as "user_id?", a.anonymous, a.body, a.source,
+        r#"SELECT a.id as "id!", a.question_id as "question_id!", a.offering_id, a.user_id as "user_id?", a.anonymous as "anonymous!", a.body as "body!", a.source,
                   a.edited_at as "edited_at?: DateTime<Utc>",
                   a.created_at as "created_at!: DateTime<Utc>",
                   u.display_name as "display_name?",
