@@ -1,6 +1,6 @@
 {
   "term": "S2027",
-  "version": 1,
+  "version": 3,
   "courses": [
     {
       "code": "CS2.201",
@@ -450,10 +450,9 @@
       "code": "CS8.301",
       "name": "Introduction to Information Security",
       "section": null,
-      "half": "H1",
+      "half": "full",
       "slots": [
-        "A4",
-        "thu5"
+        "A5"
       ],
       "labs": []
     },
@@ -523,7 +522,7 @@
       "section": null,
       "half": "full",
       "slots": [
-        "A5"
+        "A3"
       ],
       "labs": []
     },
@@ -543,7 +542,7 @@
       "section": null,
       "half": "full",
       "slots": [
-        "A5"
+        "B4"
       ],
       "labs": []
     },
@@ -583,8 +582,7 @@
       "section": null,
       "half": "H2",
       "slots": [
-        "fri5",
-        "A6"
+        "B6"
       ],
       "labs": []
     },
@@ -594,7 +592,6 @@
       "section": null,
       "half": "full",
       "slots": [
-        "sat2",
         "A6"
       ],
       "labs": []
@@ -605,7 +602,6 @@
       "section": null,
       "half": "full",
       "slots": [
-        "fri5",
         "A6"
       ],
       "labs": []
@@ -821,16 +817,6 @@
       "labs": []
     },
     {
-      "code": null,
-      "name": "Engineering Virtual Reality Systems",
-      "section": null,
-      "half": "full",
-      "slots": [
-        "B2"
-      ],
-      "labs": []
-    },
-    {
       "code": "EC2.401",
       "name": "Analog IC Design",
       "section": null,
@@ -936,7 +922,7 @@
       "section": null,
       "half": "full",
       "slots": [
-        "B3"
+        "B2"
       ],
       "labs": []
     },
@@ -976,7 +962,7 @@
       "section": null,
       "half": "full",
       "slots": [
-        "B3"
+        "B5"
       ],
       "labs": []
     },
@@ -1326,7 +1312,7 @@
       "section": null,
       "half": "full",
       "slots": [
-        "C1"
+        "A1"
       ],
       "labs": []
     },
@@ -1436,17 +1422,6 @@
       "section": null,
       "half": "full",
       "slots": [
-        "wed2",
-        "fri5"
-      ],
-      "labs": []
-    },
-    {
-      "code": null,
-      "name": "Ethics of Witnessing",
-      "section": null,
-      "half": "full",
-      "slots": [
         "C2"
       ],
       "labs": []
@@ -1458,7 +1433,7 @@
       "audience": "UG2-CSE, CSD",
       "half": "full",
       "slots": [
-        "C3"
+        "B6"
       ],
       "labs": []
     },
@@ -1520,8 +1495,8 @@
       "labs": [
         {
           "day": "wed",
-          "start": "08:30",
-          "end": "18:30"
+          "start": "10:30",
+          "end": "17:30"
         }
       ]
     },
@@ -1538,6 +1513,36 @@
           "end": "17:00"
         }
       ]
+    },
+    {
+      "code": null,
+      "name": "Compilers for Machine Learning",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "A5"
+      ],
+      "labs": []
+    },
+    {
+      "code": null,
+      "name": "Learning and Dynamics in Games",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "B3"
+      ],
+      "labs": []
+    },
+    {
+      "code": "OC3.102",
+      "name": "Value Education II",
+      "section": null,
+      "half": "full",
+      "slots": [
+        "wed3"
+      ],
+      "labs": []
     }
   ]
 }
